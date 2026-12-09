@@ -1,0 +1,11 @@
+[
+  {
+    "id": "runic-inscription",
+    "slug": "runic",
+    "type": "comparison",
+    "states": 2,
+    "height": 630,
+    "mobileHeight": 440,
+    "url": "https://docs.bluenile.design/product-proof/?set=runic-inscription&bg=E7E3D6&fg=070A12&accent=164F4B&minh=440&maxh=630&layout=embed"
+  }
+]
