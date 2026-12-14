@@ -1,11 +1,20 @@
 [
   {
-    "id": "runic-inscription",
+    "id": "bn-2b4789e3e5cf476b92a01b673b6845db",
     "slug": "runic",
-    "type": "comparison",
-    "states": 2,
-    "height": 630,
-    "mobileHeight": 440,
-    "url": "https://docs.bluenile.design/product-proof/?set=runic-inscription&bg=E7E3D6&fg=070A12&accent=164F4B&minh=440&maxh=630&layout=embed"
+    "type": "states",
+    "states": 90,
+    "height": 540,
+    "mobileHeight": 365,
+    "url": "https://docs.bluenile.design/product-proof/?set=bn-2b4789e3e5cf476b92a01b673b6845db&layout=embed&revision=1"
+  },
+  {
+    "id": "bn-0f2e19a198cb43c9984934bce40674c7",
+    "slug": "runic",
+    "type": "states",
+    "states": 4,
+    "height": 540,
+    "mobileHeight": 337,
+    "url": "https://docs.bluenile.design/product-proof/?set=bn-0f2e19a198cb43c9984934bce40674c7&layout=embed&revision=1"
   }
 ]

@@ -69,3 +69,80 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
  .toolbar{font-size:10px}.credit{font-size:10px}.intro{font-size:14px}.hint{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+
+/* A catalogue keeps the photograph in place while the label changes. */
+.embed .viewer.sample-viewer{display:block;height:auto;padding:0;max-width:none}
+.sample-viewer .page-heading[hidden]{display:none}
+.embed .sample-viewer .page-heading{padding:10px 5% 0}
+.sample-layout{position:relative;color:var(--fg);line-height:1.4}
+.sample-viewer button{border:0;padding:0;background:none;color:inherit}
+.sample-figure{position:relative;min-width:0}
+.sample-image{overflow:hidden;position:relative}
+.sample-image img{display:block;width:100%;height:100%;position:absolute;inset:0}
+.sample-collection .sample-image{cursor:zoom-in}
+.sample-image:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.sample-tabs{display:flex;justify-content:space-evenly;align-items:center;flex-wrap:wrap;gap:0 1.2%;padding:0 3% 2%}
+.sample-tabs:empty{display:none}
+.sample-filter{min-height:42px;position:relative;font-size:clamp(14px,2.32vw,23px);font-weight:400}
+.sample-filter[aria-pressed=true]{color:var(--accent)}
+.sample-filter:after{content:"";position:absolute;bottom:10%;left:0;right:0;height:2px}
+.sample-filter[aria-pressed=true]:after,.sample-filter:hover:after{background:var(--accent)}
+.sample-controls{position:relative;display:grid;grid-template-columns:12% minmax(0,1fr) 12%;align-items:start;margin-top:-4.5%;padding:0 1.6% 4%;pointer-events:none}
+.sample-controls button{pointer-events:auto}
+.sample-note{text-align:center;overflow-wrap:anywhere}
+.sample-collection .sample-note{display:flex;flex-direction:column;align-items:center;gap:5px}
+.sample-jump{min-height:42px;max-width:100%;text-wrap:balance}
+.sample-name{font:400 clamp(25px,4.2vw,45px)/1.05 var(--font-display,Georgia,serif);letter-spacing:-.025em}
+.sample-name:after{display:inline-block;content:"";width:.32em;height:.32em;transform:translateY(-.18em) rotate(45deg);border:solid var(--accent);border-width:0 .065em .065em 0;margin-left:.42em}
+.sample-meta{font-size:clamp(13px,1.86vw,18px);color:var(--muted)}
+.sample-viewer .sample-arrow{justify-self:center;display:grid;place-items:center;width:clamp(44px,7vw,70px);height:clamp(44px,7vw,70px);color:var(--accent)}
+.sample-arrow svg{width:54%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sample-arrow:disabled{opacity:.4;cursor:default}
+.sample-arrow:enabled:hover,.sample-viewer .sample-jump:hover,.sample-viewer .sample-close:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+.sample-arrow:enabled:hover svg{stroke:var(--fg)}
+.sample-error{position:absolute;text-align:center;top:40%;left:3%;right:3%;margin:0;font-size:15px}
+.sample-viewer .sample-retry{text-decoration:underline;color:var(--accent)}
+.sample-index[open]{display:flex;flex-direction:column;inset:0;margin:auto;padding:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:min(100%,900px);max-width:100%;height:min(100dvh,680px);max-height:100dvh}
+.sample-index::backdrop{background:#0009}
+.sample-find{display:flex;align-items:center;gap:4%;padding:7px 4%;border-bottom:1px solid var(--line)}
+.sample-find>input,.sample-find>span{flex:1;min-width:0}
+.sample-find input{padding:9px 2%;font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:16px}
+.sample-find input::placeholder{color:var(--muted)}
+.sample-viewer .sample-close{min-height:40px;color:var(--accent)}
+.sample-list{display:grid;align-content:start;grid-template-columns:repeat(auto-fit,minmax(min(178px,100%),1fr));gap:5px;overflow:auto;padding:8px 3%}
+.sample-viewer .sample-option{text-align:left;padding:8px 10px;overflow-wrap:anywhere;font-size:17px}
+.sample-option[aria-current=true]{background:var(--accent);color:var(--on-accent)}
+.sample-option:not([aria-current]):hover{background:var(--surface)}
+.sample-option small{display:block;font-size:12px;opacity:.8}
+.sample-zoom{overflow:auto;cursor:grab;flex:1;min-height:0;overscroll-behavior:contain}
+.sample-zoom:active{cursor:grabbing}
+.sample-zoom img{display:block;user-select:none;margin:auto}
+.sample-viewer .sample-detail[open]{width:min(100%,1520px)}
+.sample-credit{font-size:clamp(12px,1.6vw,16px);color:var(--muted);grid-column:1/-1;margin:0;padding:1.6% 7% 4%}
+.sample-swatches{display:grid;grid-template-columns:43% 54%;align-items:center;gap:0 3%;padding:0 4%}
+.sample-swatches .sample-credit{padding:1.6% 3% 5%}
+.sample-copy{padding:5% 0 4% 7%}
+.sample-copy h2{font:400 clamp(30px,4.9vw,51px)/1.03 var(--font-display,Georgia,serif);letter-spacing:-.035em;text-wrap:balance;margin:0 0 .38em}
+.sample-copy p{font-size:clamp(16px,2.2vw,21px);line-height:1.53;margin:0}
+.sample-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5%;margin:7% 0 3%}
+.sample-choices button{min-width:0;min-height:44px;overflow-wrap:anywhere;padding:7% 0 16%;font-size:14px;border-bottom:2px solid transparent}
+.sample-choices img{display:block;width:100%}
+.sample-choices [aria-pressed=true]{border-color:var(--accent)}
+.sample-choices button:hover{border-color:var(--fg)}
+.sample-swatches .sample-note{font-size:clamp(13px,1.7vw,16px);color:var(--muted);text-align:left;min-height:1.5em}
+@media(max-width:600px){
+ .sample-swatches{display:flex;flex-direction:column;align-items:stretch}
+ .sample-copy{padding:0 4%}
+ .sample-choices{max-width:320px;margin:4% auto 1%}
+ .sample-swatches .sample-note{text-align:center}
+ .sample-swatches .sample-figure{width:90%;max-width:388px;margin:2% auto}
+ .sample-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 1% 2%}
+ .sample-filter{justify-self:center;min-width:44px}
+ .sample-controls{margin-top:0;grid-template-columns:44px minmax(0,1fr) 44px;padding:0 2% 5%}
+ .sample-meta{font-size:13px;line-height:1.25}
+ .sample-name{font-size:clamp(21px,6.5vw,29px)}
+ .sample-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sample-viewer .sample-option{font-size:15px;padding:5px}
+ .sample-find{gap:2%;padding:5px 3%}
+}
