@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<base href="../">
+<title>Full Cleanup · Node Noodle Nuker · Blue Nile 3D</title>
+<link rel="stylesheet" href="Proof/style.css">
+</head><body>
+<main aria-label="Full Cleanup — Node Noodle Nuker"><section id="full" aria-label="Full Cleanup">
+<div class="choices" role="group" aria-label="Choose a Blender editor">
+<button type="button" data-key="geometry">Geometry Nodes</button>
+<button type="button" data-key="shader">Shader Editor</button>
+<button type="button" data-key="compositor">Compositor</button>
+</div>
+<div class="example"></div>
+</section></main>
+<template id="viewer">
+<div class="stage">
+<div class="well"><img class="graph" alt=""><p class="failure" hidden>Image unavailable. <a target="_blank" rel="noopener">Open the original ↗</a></p></div>
+<img class="frame" alt="">
+</div>
+<div class="buttons" role="group" aria-label="Choose view">
+<button data-view="before">Before</button><button data-view="after">After</button>
+<button class="enlarge" title="Inspect at full size" aria-label="Enlarge image">Zoom<span> ↗</span></button>
+</div>
+<div class="caption" aria-live="polite"><h3></h3><p></p></div>
+</template>
+<dialog aria-label="Inspect image">
+<div class="bar"><strong></strong><button id="flip">After</button><button id="size">Actual size</button><button id="done">Close</button></div>
+<div class="scroll" tabindex="0"><img alt=""></div>
+</dialog>
+<script src="Proof/compare.js"></script></body></html>
