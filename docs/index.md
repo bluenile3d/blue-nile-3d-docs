@@ -43,6 +43,14 @@ Official installation instructions, user guides, feature references, FAQs, and t
 
     [Open Style Thief documentation](style-thief/index.md)
 
+-   **Node Noodle Nuker**
+
+    ---
+
+    Tidies node layouts in Geometry Nodes, the Shader Editor and the Compositor.
+
+    [Open Node Noodle Nuker documentation](node-noodle-nuker/index.md)
+
 </div>
 
 ## Support information

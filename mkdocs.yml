@@ -77,3 +77,7 @@ nav:
           - Overview: style-thief/index.md
           - User Guide: style-thief/user-guide.md
           - FAQ: style-thief/faq.md
+      - Node Noodle Nuker:
+          - Overview: node-noodle-nuker/index.md
+          - User Guide: node-noodle-nuker/user-guide.md
+          - FAQ: node-noodle-nuker/faq.md
