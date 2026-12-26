@@ -1,8 +1,6 @@
 # RUNIC
 
-RUNIC creates editable runes, symbols, lettering, and decorative marks directly in Blender. It uses Geometry Nodes for the generated result, so the original path or object can remain adjustable while you develop the design.
-
-Use RUNIC to place symbols along curves and mesh edges, at individual points, across selected mesh faces, or directly on a mesh surface. It also includes a bundled font library, prepared phrase sets where available, font importing, and tools for turning hand-drawn symbols into reusable personal libraries.
+RUNIC creates editable lettering and symbols in Blender. Place them along curves or mesh edges, draw a path on a surface, or assign one symbol to each selected face. You can also import fonts and turn hand-drawn symbols into a personal font library.
 
 ## Documentation
 
@@ -12,7 +10,7 @@ Use RUNIC to place symbols along curves and mesh edges, at individual points, ac
 
     ---
 
-    Installation, placement workflows, fonts, text sources, appearance controls, materials, finishing, and personal libraries.
+    Creating and fitting inscriptions, editing symbols, weathering, materials, animation and mesh export.
 
     [Read the User Guide](user-guide.md)
 
@@ -20,7 +18,7 @@ Use RUNIC to place symbols along curves and mesh edges, at individual points, ac
 
     ---
 
-    Short answers for common workflow questions, import issues, surface placement, missing symbols, and geometry troubleshooting.
+    Help with missing runes, surface distortion, font recovery, geometry problems and hidden objects.
 
     [Read the FAQ](faq.md)
 
@@ -28,10 +26,12 @@ Use RUNIC to place symbols along curves and mesh edges, at individual points, ac
 
 ## Quick start
 
-1. Install the RUNIC ZIP in Blender using **Edit → Preferences → Get Extensions → Install from Disk**.
-2. Select a mesh object and choose a preset such as **Line**, **Circle**, **Arch**, or **Single Rune** from the RUNIC panel.
-3. Choose a font with **Browse Fonts**.
-4. Select **Random**, **Text**, **Symbols**, or **Phrase** when the selected font provides a phrase set.
-5. Adjust placement and appearance in the RUNIC panels.
+1. [Install RUNIC](user-guide.md#installation). In the 3D Viewport, press `N` and open the **RUNIC** tab.
+2. In Object Mode, deselect all objects and choose **Line**.
+3. In **Inscription → Browse Fonts**, select **Elder Futhark** and click **Use Selected Font**.
+4. Choose **Symbols → Edit Symbols**. Pick a few runes in order, then click **Apply**.
+5. In **Placement**, click **Fit Text** to fit the runes along the line. Choose **Appearance → Raised** and adjust **Raised Depth**.
 
-The original path or object remains editable. See the [User Guide](user-guide.md) for the full workflow.
+The curve and lettering remain editable. To make a separate mesh, choose **Finish → Create Mesh Copy**.
+
+[See how to fit a tapered inscription to a blade](user-guide.md#fit-an-inscription-to-a-blade).

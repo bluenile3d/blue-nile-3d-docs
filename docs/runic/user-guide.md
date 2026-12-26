@@ -1,238 +1,531 @@
 # RUNIC — User Guide
 
-RUNIC creates editable lettering, runes, symbols, and decorative marks in Blender. Its generated geometry is controlled by Geometry Nodes, while the original curve or object remains available for further editing.
+RUNIC places lettering and symbols on editable paths, individual points and mesh faces. You can change the lettering, adjust how it fits the model and make a separate mesh when the design is ready.
 
 ## Installation
 
-1. Download the RUNIC release ZIP.
-2. Leave the ZIP intact; do not extract or rearrange its contents.
-3. In Blender, open **Edit → Preferences → Get Extensions**.
-4. Open the menu in the upper-right corner and choose **Install from Disk**.
-5. Select the RUNIC ZIP and enable **RUNIC** if Blender does not do so automatically.
+RUNIC requires Blender 5.2 or later.
+
+1. Download the RUNIC ZIP and leave it compressed.
+2. In Blender, open **Edit → Preferences → Get Extensions**. Choose **Install from Disk** from the upper-right menu and select the ZIP.
+3. Enable **RUNIC** if needed. In the 3D Viewport, press `N` and open the **RUNIC** tab.
 
 ## How RUNIC works
 
-RUNIC starts from a curve, generated path, point object, selected mesh faces or edges, or a path drawn on a surface. It places font glyphs on that starting geometry and keeps the placement, text, and geometry controls available in the RUNIC panels.
+An inscription is the editable RUNIC object. Select it in Object Mode to change the font and lettering in **Inscription**, arrange the runes in **Placement** and adjust their shape in **Appearance**. When the lettering follows a curve, you can still edit the curve itself.
 
-The normal order of work is:
+For a first inscription, try the [quick start](index.md#quick-start). Select any illustration in this guide to open it at full size.
 
-1. Create or select a path, object, or mesh selection.
-2. Choose a font and text source.
-3. Set placement and appearance.
-4. Assign materials or generate UVs if needed.
-5. Keep the RUNIC object editable, or create a separate finished mesh when the design is ready.
+### Opening an older project
+
+Save a copy of the project first. Opening a file leaves existing inscriptions unchanged. To edit one, select it in Object Mode and click **Update to RUNIC 4** if prompted. Linked objects need a local editable copy.
+
+If **Verify Project Font** appears, [check the saved font](#saved-project-fonts) before replacing it. Check the lettering, surface fit and any [animation](#animation), then run **Check Placement** before saving.
 
 ## Creating RUNIC objects
 
-![RUNIC creation panel with surface drawing, path presets, and library import controls](../assets/images/runic/creation-panel.png){ .docs-shot .docs-shot--compact loading=lazy width=238 height=283 }
+### Line, Circle, Arch, and Single Rune
+
+In Object Mode, deselect everything and choose **Line**, **Circle**, **Arch** or **Single Rune**. The first three create editable curves. **Single Rune** places one mark without a path. With an inscription selected, use **Inscription → New Inscription** to add another.
+
+[![Runes arranged in an arch, around a circle and along a blade, with a single rune on the right](../assets/images/runic/creation-modes.png){ .docs-shot loading=lazy width=1189 height=840 }](../assets/images/runic/creation-modes.png)
 
 ### Existing curve
 
-Select a curve and click **Add RUNIC to Selected Curve**. The selected curve remains editable, including its multiple splines and closed paths.
-
-### Line, Circle, Arch, and Single Rune
-
-When no curve is selected, use a RUNIC preset:
-
-- **Line** creates a straight editable path.
-- **Circle** creates a closed circular path that can fill its circumference with symbols.
-- **Arch** creates an editable curved path.
-- **Single Rune** creates one editable point without a curve.
-
-![Examples created with RUNIC paths and individual rune placement](../assets/images/runic/creation-modes.png){ .docs-shot loading=lazy width=1189 height=840 }
+Select an editable curve in Object Mode and click **Add RUNIC to Selected Curve**. For a curve that follows a mesh, position it near the intended surface, select only the curve and mesh, then click **Add RUNIC to Curve on Surface**.
 
 ### Selected mesh edges
 
-In **Edit Mode**, select one or more edges and click **RUNES along Selected Edges**. RUNIC creates an editable curve path from the edge selection.
+In Edit Mode, use Edge Select to select one continuous, unbranched chain or loop. Choose **RUNES along Selected Edges**. RUNIC creates a separate editable curve attached to the mesh. Changing the edge selection later does not redraw the curve.
 
 ### Selected mesh faces
 
-In **Edit Mode**, switch to Face Select, select one or more faces, and click **RUNES on Selected Faces**. By default, RUNIC creates one placement for each selected face.
-
-Use **Faces per Rune** to group adjacent selected faces into larger placement regions. **Fixed** uses one consistent rune size, while **Fit Faces** scales each rune to its face or grouped region. **Face Margin**, **Alignment**, **Rotate Rune**, and **Surface Offset** refine the result.
+In Edit Mode, use Face Select to select the faces and click **RUNES on Selected Faces**. RUNIC creates one editable object with a position on each face. You can [group faces, adjust the fit or change the selection](#selected-faces) later.
 
 ### Drawing on a mesh surface
 
-Select a mesh in Object Mode and choose **Draw RUNES on Surface** to enter curve drawing mode.
+Select a mesh in Object Mode and choose **Draw RUNES on Surface**. Draw one continuous stroke. When you release it, **Refine Drawn Path** opens.
 
-RUNIC creates a curve path and uses the mesh as its surface target. For an existing curve and mesh, select exactly one of each and use **Add RUNIC to Curve on Surface** or **Attach to Selected Surface**.
+- **Smooth** reduces jitter. **Decimate** reduces the number of control points. A value of 50% does not mean half the points will be removed.
+- **Preserve Corners** keeps deliberate changes in direction. Both endpoints stay fixed.
+- **Original** shows the starting path. Set both sliders to zero to keep every sample. Use **Update Preview** if the preview is waiting for an update.
 
-Surface placement has two modes:
+[![Refine Drawn Path with Preserve Corners enabled and 347 samples reduced to 26 control points](../assets/images/runic/refine-path.png){ .docs-shot loading=lazy width=1122 height=704 }](../assets/images/runic/refine-path.png)
 
-- **Clean** keeps each rune rigid while placing it against the surface. It is generally the clearest choice for hard-surface objects.
-- **Wrap** bends rune points to follow the target more closely. It suits smoother organic forms but can distort symbols on tight or uneven geometry.
+Click **Apply** to create the inscription or **Cancel** to discard the stroke. If the stroke crosses a gap, check where the preview stops before choosing **Use This Segment**. To start again, enable **Redraw on confirm** and confirm.
 
-=== "Before Wrap"
+### Refining a saved path
 
-    ![Runes before being wrapped to a curved mesh surface](../assets/images/runic/surface-before-wrap.png){ .docs-shot loading=lazy width=1289 height=875 }
+Select the inscription and open **Placement → Drawn Path → Refine Path**. Use **Restore Drawn Stroke** to start from the original samples. If you have edited the curve, confirm **Replace my path edits** only if you want to discard those edits.
 
-=== "After Wrap"
+Choose **Use Current Path** to refine the edited curve instead. Applying this change replaces the saved starting path. Duplicate the inscription first if you want both versions.
 
-    ![Runes wrapped to follow a curved mesh surface](../assets/images/runic/surface-after-wrap.png){ .docs-shot loading=lazy width=1272 height=880 }
+[![Restore Drawn Stroke on a sword blade, reducing 417 samples to 11 control points](../assets/images/runic/sword-refine.png){ .docs-shot loading=lazy width=1344 height=815 }](../assets/images/runic/sword-refine.png)
 
-Use **Change Surface** to choose another target or **Detach from Surface** to remove surface attachment.
+Refinement needs one open Bézier or Poly spline. If the surface has changed, check the new projection before accepting it. Run **Check Placement** again after changing the length of the path.
 
 ## Fonts and text sources
 
 ### Choosing a font
 
-Click **Browse Fonts** to open the font browser. The bundled library is organized into:
+In **Inscription → Browse Fonts**, search by font name, glyph, key or character code. Use **Can type** for keyboard input or **Has phrases** for prepared sequences. Select a card to preview the lettering, then click **Use Selected Font**. This also saves changes to **Favourites**.
 
-- **Historical**
-- **Magical**
-- **Latin**
-- **Fictional**
-- **Decorative**
-- **My Runes** for your imported libraries
+[![Browse Fonts showing the Elder Futhark preview and filters for typing, phrases, favourites and recent fonts](../assets/images/runic/browse-fonts.png){ .docs-shot loading=lazy width=1370 height=810 }](../assets/images/runic/browse-fonts.png)
 
-Each font has its own preview card. Choose a font before setting up text or symbol content.
-
-![RUNIC font browser showing font categories and a preview card](../assets/images/runic/font-browser-crop.png){ .docs-shot .docs-shot--compact loading=lazy width=535 height=391 }
+RUNIC remembers **Text** and **Symbols** separately for each font on each inscription. Switch back to the same font and mode to recover your lettering.
 
 ### Random
 
-**Random** fills the selected path or object with valid symbols from the selected font. Set a **Seed** to make an arrangement repeatable; change the seed to generate a different arrangement.
-
-The available placement points limit how many symbols can be placed. A Single Rune object or one-face rune object receives one symbol.
+Set **Length** to choose how many symbols to generate along a path. Change **Seed** to try another arrangement. With the same font, symbol selection and length, the same seed reproduces the sequence. On faces, RUNIC fills the available positions. **Single Rune** generates one mark.
 
 ### Text
 
-**Text** uses characters supported by the selected font. If the normal text option is unavailable, the font may be a symbols-only library rather than a conventional alphabet.
+Type in **Text**, or in **Rune** for a single mark. A key can produce a symbol instead of a letter. If a font has no keyboard mapping, use **Symbols**.
 
 ### Symbols
 
-**Symbols** lets you select individual glyphs from the font browser. The gallery is based on the font's character map.
+Click **Edit Symbols** to choose individual glyphs, or **Choose Rune** for a single mark. Each number in the strip identifies a position in the sequence.
 
-[![RUNIC symbol browser showing selectable glyphs from the current font](../assets/images/runic/symbol-browser-crop.png){ .docs-shot loading=lazy width=904 height=418 }](../assets/images/runic/symbol-browser-crop.png)
+1. Use **Append** to add a glyph at the end. **Insert Before** adds one before the selected position.
+2. To change one rune, click its number or set **Slot**. With **Replace Selected** active, pick a replacement. Select the next position explicitly if you want to replace another rune.
+3. Use **Move Left**, **Move Right** or **Remove** to adjust the sequence. Click **Apply** to keep the changes or press `Esc` to discard the edits made in the dialog.
+
+[![Edit Symbols with slot 2 selected for replacement in a four-rune inscription](../assets/images/runic/replace-symbol.png){ .docs-shot loading=lazy width=1370 height=810 }](../assets/images/runic/replace-symbol.png)
+
+**Remove Last** and **Clear All** in the sidebar act immediately. If a new font shows **Substituted positions** or **Missing glyphs at positions**, check those slots in **Edit Symbols**.
+
+On selected faces, **Repeat to Fill** repeats a short **Text** or **Symbols** sequence. For example, three symbols on eight faces give **ABCABCAB**. With repeating off, the last five faces stay empty. If you reduce the number of faces, RUNIC keeps the extra symbols in the draft.
 
 ### Phrase
 
-Some fonts include prepared phrase sets. Choose a phrase from the **Phrase Bank** and RUNIC converts it to the associated font symbols.
+Choose **Phrase** and select a prepared sequence from the **Phrase Bank**. For example, try **Kylver rune row** with **Elder Futhark**. This mode is available for fonts with phrases on paths and on face selections with at least two placements.
 
-Phrase mode is unavailable for a Single Rune object, a face-rune object with one selected face, or a font without a phrase set.
+### Bundled font index
+
+Expand a category to check which fonts support typing. **Symbols** counts the glyphs in the picker. **Phrases** counts the prepared choices. Your imported fonts are listed separately in [My Runes](#personal-libraries).
+
+??? note "Historical"
+
+    | Font | Text | Symbols | Phrases |
+    |---|---|---:|---:|
+    | Anatolian Hieroglyphs | — | 583 | — |
+    | Bamum | — | 655 | — |
+    | Coelbren y Beirdd | — | 71 | — |
+    | Duployan | — | 141 | — |
+    | EBH Runes | Yes | 28 | 12 |
+    | Egyptian Hieroglyphs | — | 1,071 | — |
+    | Elder Futhark | — | 24 | 5 |
+    | Glagolitic | — | 94 | — |
+    | KEIL Cuneiforms | Yes | 37 | — |
+    | Khitan Seal Glyphs | — | 80 | — |
+    | Mayan | Yes | 52 | — |
+    | Meroitic | — | 122 | — |
+    | Naxi Pictographs | — | 2,164 | — |
+    | Nüshu | — | 396 | — |
+    | Ogham Lithic | — | 28 | 4 |
+    | Old North Arabian | — | 32 | — |
+    | Old South Arabian | — | 32 | — |
+    | Phags-pa Book | — | 56 | — |
+    | Phags-pa Tibetan | — | 52 | — |
+    | Runic | — | 88 | 7 |
+    | Runic Beagnoth | — | 45 | 2 |
+    | Runic Ruled | — | 88 | 7 |
+    | Sani Yi Symbols | — | 2,887 | — |
+    | Shuishu Symbols | — | 471 | — |
+
+??? note "Magical"
+
+    | Font | Text | Symbols | Phrases |
+    |---|---|---:|---:|
+    | Alphabet of the Genii | Yes | 40 | — |
+    | Ancient Runes | — | 46 | — |
+    | Angelic | Yes | 22 | — |
+    | Barddas Runes | Yes | 40 | — |
+    | Celestial B | Yes | 22 | — |
+    | Coptic | Yes | 64 | — |
+    | Daggers | Yes | 29 | — |
+    | Enochian | Yes | 22 | — |
+    | Hebrew Esoteric | Yes | 62 | — |
+    | Malachim A | Yes | 23 | — |
+    | Meroitic Hieroglyphics | Yes | 23 | — |
+    | Occult Symbols | Yes | 93 | — |
+    | Pantheus Voarchadumia | Yes | 26 | — |
+    | Passing River B | Yes | 22 | — |
+    | Pecti-Wita Runes | Yes | 28 | — |
+    | Phoenician | — | 29 | — |
+    | Pictish Swirl | Yes | 33 | — |
+    | Theban A | Yes | 46 | — |
+    | Theban B | Yes | 46 | — |
+    | Theban C | Yes | 24 | — |
+
+??? note "Latin"
+
+    | Font | Text | Symbols | Phrases |
+    |---|---|---:|---:|
+    | 1458 Gutenberg | Yes | 344 | 20 |
+    | 1483 Koberger | Yes | 157 | 20 |
+    | 1501 Manutius | Yes | 506 | 20 |
+    | 1513 Prayer Book | Yes | 196 | 20 |
+    | 1518 Neudoerffer Fraktur | Yes | 260 | 20 |
+    | 1520 Gilgengart | Yes | 159 | 20 |
+    | 1999 Anglaise | Yes | 297 | 20 |
+    | 1999 Carolina | Yes | 164 | 20 |
+    | 2000 Bastarda | Yes | 170 | 20 |
+    | 2000 Uncialis | Yes | 110 | 20 |
+    | 2001 Rotunda Formata | Yes | 208 | 20 |
+    | 2003 Lombarden | Yes | 47 | 20 |
+    | Beowulf | Yes | 154 | 20 |
+    | Cerne | Yes | 157 | 20 |
+    | Cissanthemos | Yes | 162 | 20 |
+    | Eadui | Yes | 234 | 20 |
+    | EBH Initials | Yes | 32 | 20 |
+    | EBH Runes | Yes | 28 | 12 |
+    | Joscelyn | Yes | 157 | 20 |
+    | Parker Chronicle | Yes | 159 | 20 |
+
+??? note "Fictional"
+
+    | Font | Text | Symbols | Phrases |
+    |---|---|---:|---:|
+    | Aelfa | Yes | 61 | 5 |
+    | Attack Position | Yes | 62 | 11 |
+    | Auraboo | Yes | 62 | 12 |
+    | Aurebesh Bloops | Yes | 36 | 12 |
+    | Aurebesh Calligraphy | Yes | 62 | 12 |
+    | Brakiri | Yes | 44 | — |
+    | Centauri | Yes | 56 | — |
+    | Elfic Caslin | Yes | 130 | 5 |
+    | Goblin | Yes | 76 | 5 |
+    | Goblin Vertical | Yes | 76 | 5 |
+    | Greifswalder Tengwar | Yes | 123 | 5 |
+    | Kilrathi | Yes | 60 | — |
+    | Krell | Yes | 62 | — |
+    | Kromagg | Yes | 25 | — |
+    | Mando | Yes | 51 | 12 |
+    | Moon Runes | — | 45 | — |
+    | Naboo | Yes | 57 | 12 |
+    | Stargate | Yes | 38 | — |
+    | Tengwar Gandalf | Yes | 65 | 5 |
+    | Tengwar Parmaite | — | 94 | — |
+    | Tirion Sarati | Yes | 49 | 4 |
+
+??? note "Decorative"
+
+    | Font | Text | Symbols | Phrases |
+    |---|---|---:|---:|
+    | Interlace Set | — | 21 | — |
+    | Knots Zoo Dark | — | 711 | — |
+    | Knots Zoo Holy | — | 697 | — |
+    | Knots Zoo Rustic | — | 693 | — |
+    | Knots Zoo Teeth | — | 693 | — |
 
 ## Placement controls
 
+### Check Placement and Fit Text
+
+In Object Mode, leave **Viewport** enabled and click **Placement → Check Placement**. **Last check** shows how many visible runes fit and which positions were skipped. Spaces take up room but do not count as visible runes. Check again after editing the curve, changing other modifiers or moving to a different frame.
+
+| Task | Placement control |
+| --- | --- |
+| Along an open path | **Fit Text** adjusts **Rune Size** while keeping the spacing, taper and style settings. It can enlarge or reduce the lettering. |
+| Around a single loop | **Fill Closed Path** spreads the runes around the circumference. |
+| Across selected faces | **Fit Faces** sizes each rune to its face or group. |
+| To reset the overall proportions | **Reset Proportions** recalculates size, depth, bevel and related settings. On paths it also resets spacing and offsets. On faces it selects **Fit Faces**. |
+
+If the check reports missing positions, see [Why are some runes missing?](faq.md#why-are-some-runes-missing).
+
+### Fit an inscription to a blade
+
+1. [Draw a path](#drawing-on-a-mesh-surface) from the guard towards the tip. Choose the font and symbols for the blade.
+2. In **Placement**, choose **Anchor → Middle** to centre each rune across the line and **Align → Center** to centre the row along it.
+3. Enable **Taper** below **Rune Size**. Set **Start Size ×** to 1 and **End Size ×** to 0.55 to taper down to 55% of the base size at the tip. Turn off **Follow Reading Direction** to keep the small end at the tip when you reverse the lettering.
+4. Click **Check Placement**, then **Fit Text**. If the tip is too narrow, pull **End** back with **Edit Placement**, apply the change and fit again.
+
+In this example, only 38 of 72 runes fit at the original size. **Fit Text** reduces **Rune Size** from 0.06 to about 0.033 so all 72 fit with the same taper.
+
+=== "Before fitting · 38 of 72"
+
+    [![Check Placement reports 34 runes beyond the ends of the blade at Rune Size 0.06](../assets/images/runic/sword-check.png){ .docs-shot loading=lazy width=1344 height=815 }](../assets/images/runic/sword-check.png)
+
+=== "After fitting · 72 of 72"
+
+    [![All 72 runes fit on the blade with the end size still set to 0.55](../assets/images/runic/sword-fit.png){ .docs-shot loading=lazy width=1344 height=815 }](../assets/images/runic/sword-fit.png)
+
+### Edit Placement in the viewport
+
+For a path with one spline, select the inscription in Object Mode and click **Placement → Edit Placement**. Drag **Across** to move the row sideways or click the arrow to reverse the reading direction.
+
+=== "Open path"
+
+    Drag **Start** and **End** along the path to set the usable range. Enable **Taper** first to adjust the two **Size** handles.
+
+    [![Open path with Start, End, Across, direction and two Size handles](../assets/images/runic/placement-handles.png){ .docs-shot loading=lazy width=1122 height=704 }](../assets/images/runic/placement-handles.png)
+
+=== "Closed path"
+
+    Drag **Phase** to move the first rune around the loop. Turn off **Fill Closed Path** to use the original spacing around only part of the loop.
+
+    [![Phase handle on a closed loop with the direction arrow and Across handle](../assets/images/runic/loop-placement.png){ .docs-shot loading=lazy width=1122 height=704 }](../assets/images/runic/loop-placement.png)
+
+Hold `Shift` for finer movement. Click **Apply** or press `Enter` to keep the changes. Press `Esc` to restore the starting values. Keyframed or driven controls have no draggable handles.
+
 ### Paths and edges
 
-Use **Fit Sizes to Path** when you want proportional starting values for rune size, spacing, offsets, depth, outline, bevel, and related controls. It makes a one-time adjustment; later edits remain under your control.
+| Control | Effect |
+| --- | --- |
+| **Start** and **End** | Set the usable part of an open path. Values of 0.1 and 0.9 use the middle 80%. Reversing the text keeps the same section. |
+| **Align** | Places the row at the start, centre or end of that range. **Original** uses the font's own character positions. |
+| **Anchor** | Places the path at the font's **Baseline** or the visible **Bottom**, **Middle** or **Top** of each glyph. |
+| **Move Along Path** and **Move Across Path** | Slide the whole row along the path or shift it sideways. |
+| **Character Spacing** and **Word Spacing** | Change the gaps between glyphs, or between words in Text and Phrase modes. |
+| **Roll Around Path** and **Spin Each Rune** | Roll the lettering around the path or turn each rune in its own plane. |
+| **Keep Clear of Ends** | Keeps the full width of each glyph inside the range. Increase **End Clearance** for extra space. |
+| **Avoid Sharp Corners** | Skips glyphs that would straddle a bend sharper than **Corner Sharpness**. For paths without a surface target, **Corner Clearance** reserves extra space around the bend. |
 
-Use these controls to arrange runes along a curve or selected edges:
+**Taper** varies rune size across the active range. **Falloff** of 1 changes size evenly. Lower values concentrate the change near the start, higher values near the end. **Follow Reading Direction** makes the taper reverse with the text.
 
-- **Rune Size** controls overall scale.
-- **Character Spacing** adjusts the gap between glyphs.
-- **Word Spacing** adjusts the gap between words.
-- **Move Along Path** moves the whole arrangement along the path.
-- **Move Across Path** moves runes sideways from the path.
-- **Reverse Direction** flips the reading direction.
-- **Roll Around Path** changes which way the rune surfaces face around the path.
-- **Spin Each Rune** turns every symbol within its own plane. A 90-degree spin is useful for vertical rune strings.
-- **Keep Clear of Ends** reserves empty space at open-path ends.
-- **Avoid Sharp Corners** reduces crowding around sharp corners.
-- **Fill Closed Path** distributes the result around a cyclic curve.
+On several open splines, the range and taper use the combined length. Use the sidebar for these paths. Separate mixed open and closed splines to fit the open paths or fill a single loop.
 
-![RUNIC path placement controls](../assets/images/runic/placement-controls.png){ .docs-shot .docs-shot--compact loading=lazy width=400 height=280 }
-
-**Show Path Guide** displays temporary viewport-only guide points. They are not rendered, exported, or retained when the modifier is applied.
+In **Appearance**, enable **Show Path Guide** to see the path points in the viewport. Adjust their size with **Guide Radius**.
 
 ### Single Rune
 
-Single Rune uses a procedural mesh point rather than a curve. Move, rotate, or scale its object using Blender's normal transform tools. Use **Rotate Rune** or **Spin Each Rune** for an additional turn within the point's plane. Phrase mode is unavailable because it has one placement point.
+Move, rotate or scale the object directly. In **Placement**, use **Rune Size**, **Rotate Rune** and **Spin Each Rune** to adjust the mark.
 
-### Selected faces
+## Selected faces
 
-Use **Fit Sizes to Faces** for proportional starting values based on the selected geometry. It also switches the result to **Fit Faces**.
+In **Placement**, set **Faces per Rune** to group neighbouring faces. A value of 2 places one rune across each pair. Disconnected faces and sharply folded regions stay separate. Check **Rune placements** after grouping.
 
-- **Faces per Rune** groups connected faces into placement regions. A value of 2 places one rune across each pair of adjacent faces. Disconnected faces and sharply folded regions remain separate.
-- **Upright** keeps every symbol upright relative to the source object.
-- **Follow Faces** turns symbols along a connected strip, such as an arch or curved band. It changes their alignment without bending them.
-- **Fixed** uses one consistent rune size.
-- **Fit Faces** scales each rune proportionally to its face or grouped region.
-- **Face Margin** adds space around a fitted rune. Enter a negative value to extend the rune beyond the normal fit area.
-- **Rotate Rune** turns symbols within the face plane.
-- **Surface Offset** moves the result away from or into the source faces.
+- **Fixed** uses one **Rune Size** for all positions.
+- **Fit Faces** scales each rune to its face or group. **Fit Visible Glyphs** measures the visible shape instead of the font's overall size. Increase **Face Margin** to leave more space around each rune.
+- **Rotate Rune** turns the symbol within the face. Use **Surface → Face Offset** to move it along the face normal.
 
-![RUNIC selected-face grouping, alignment, fitting, and offset controls](../assets/images/runic/face-placement-controls.png){ .docs-shot .docs-shot--compact loading=lazy width=400 height=244 }
+### Align runes to a guide
 
-The **Rune placements** count in the Placement panel shows how many runes the current grouping creates. Simple connected face strips give the most predictable grouping.
+In **Surface**, choose **Upright** to keep a consistent orientation relative to the source object, or **Follow Faces** to follow a connected strip such as a helmet rim.
+
+For a specific direction, choose **Guide Curve** and assign a Bézier curve, Poly curve or edge-only mesh as the **Direction Guide**. Choose **Horizontal** or **Vertical** to set which axis follows the guide. Try **Align Neighbor Directions** if adjacent runes flip.
+
+Enable **Use Modified Surface** to follow face positions and normals after modifiers such as Shrinkwrap. Click **Refresh Face Alignment** after editing the guide or source modifiers. Alignment turns each rune in place. To bend the rune itself, use [Wrap](#fitting-runes-to-a-surface).
+
+### Rebind after editing a mesh
+
+If the face order changes or you want to use different faces, keep the inscription and replace its selection.
+
+1. On the original or replacement mesh, select the new faces in Edit Mode.
+2. Choose **Rebind from Selected Faces** and pick the existing inscription.
+3. Check the new placement count and face order, then click **Rebind**.
+4. Select the inscription and run **Check Placement**. Check **Repeat to Fill** if you now have more faces than symbols.
+
+[![Rebind from Selected Faces previews a change from six placements to four and shows the new reading order](../assets/images/runic/rebind-faces.png){ .docs-shot loading=lazy width=1122 height=704 }](../assets/images/runic/rebind-faces.png)
+
+## Fitting runes to a surface
+
+Select an inscription and choose a mesh under **Surface → Surface Target**. You can also select the inscription and a mesh together and click **Attach to Selected Surface**. Use **Change Surface** to switch targets or **Detach from Surface** to remove the attachment without losing the path.
+
+On face inscriptions, the source mesh determines the placement and direction. A separate **Surface Target** determines how the lettering fits the surface.
+
+- **Clean** keeps each rune rigid. Start here for hard-surface models.
+- **Wrap** bends the geometry to follow the target. Use it where a flat rune would lift away from a curved surface.
+
+=== "Before Wrap"
+
+    [![Edges of the runes extending away from a curved sword grip](../assets/images/runic/surface-before-wrap.png){ .docs-shot loading=lazy width=1289 height=875 }](../assets/images/runic/surface-before-wrap.png)
+
+=== "After Wrap"
+
+    [![The same runes following the curved surface of the grip](../assets/images/runic/surface-after-wrap.png){ .docs-shot loading=lazy width=1272 height=880 }](../assets/images/runic/surface-after-wrap.png)
+
+Use **Surface Lift** to move the lettering away from or into the target. For a closer fit in **Wrap**, enable **Refine Wrap Geometry** and start with **Wrap Detail** at 2.
+
+**Project from Rune Face** looks in both directions along each rune's placement axis. Reduce **Projection Distance** or **Max Surface Angle** if strokes jump to the far side of a thin object. Zero distance selects an automatic limit. Where no suitable surface is found, the points remain in the rune's original plane. Turn off **Project from Rune Face** to use the nearest surface instead.
 
 ## Appearance and geometry
 
-Choose an appearance in the RUNIC panels:
-
-- **Flat** creates a flat filled result.
-- **Raised** creates closed geometry with depth.
-- **Outline** creates an outline without a filled body.
-
-### Outline cleanup and smoothing
-
-The Appearance panel provides several controls for different kinds of shape cleanup:
-
-- **Simplify Outline** reduces unnecessary points and small contour bumps. It is especially useful for symbols imported from drawings or scans. Start around 0.3–1 and increase gradually; higher values can remove intentional details or make curves more angular.
-- **Remove Tiny Details** appears when **Simplify Outline** is above zero. Enable it when unwanted specks or pinholes remain, but check that intentional dots and openings are preserved.
-- **Shape Smoothing** softens corners and uneven edges. High values can shrink thin strokes or change the silhouette, so increase it gradually.
-- **Curved Edge Geometry**, under **Appearance → Advanced**, controls the geometry used for genuinely curved font edges. It does not remove noise from the source outline.
-- **Font Repair**, also under **Appearance → Advanced**, targets tiny point clusters that can cause spikes or other artifacts in bevels and outlines. Start with **Safe**, then use a stronger mode only when the visible problem remains.
-
-![RUNIC appearance controls including outline simplification, smoothing, reverse depth, bevel, and font repair](../assets/images/runic/appearance-controls.png){ .docs-shot .docs-shot--compact loading=lazy width=400 height=486 }
-
-Reduce bevel or outline width if fine details collapse. Use **Clean** rather than **Wrap** if surface symbols become visibly distorted.
-
-=== "Artifacts visible"
-
-    [![Raised rune geometry showing artifacts around a tight inner curve](../assets/images/runic/font-repair-before-detail.png){ .docs-shot loading=lazy width=670 height=400 }](../assets/images/runic/font-repair-before-detail.png)
-
-=== "After repair"
-
-    [![Raised rune geometry after repairing the tight inner curve](../assets/images/runic/font-repair-after-detail.png){ .docs-shot loading=lazy width=670 height=400 }](../assets/images/runic/font-repair-after-detail.png)
+In **Appearance**, choose **Flat** for filled faces, **Raised** for solid lettering or **Outline** for the border alone.
 
 ### Raised geometry
 
-**Raised Depth** controls the thickness of a raised rune. Enable **Reverse Depth** to build that thickness on the opposite side of the rune's base while retaining outward-facing normals. On a surface-attached object, reversed geometry may extend inside the target and become hidden.
+**Raised Depth** sets the thickness. **Reverse Depth** extends the rune on the opposite side of its base. It does not cut into another mesh. For engraved lettering, use a [mesh copy](#finishing-or-removing-runic) as a Boolean cutter.
 
-Reverse Depth does not engrave or cut the source object. Use the raised rune with Blender's Boolean tools when you need recessed geometry.
+Without a surface target, **Front Face Scale** changes the width of the front of each raised rune. To make successive runes smaller along a curve, use **Placement → Taper** instead.
+
+Enable **Bevel** to round the edges. Start with a small **Bevel Width** on thin strokes. One segment gives a chamfer. Increase **Segments** for a rounded edge and adjust **Bevel Shape** to change its profile. **Smooth Sides** smooths the side walls while keeping the front and back faces sharp.
+
+### Outlines
+
+Without a surface target, **Outline** creates a tube. Choose a **Round**, **Square** or **Star** profile, then set **Outline Width**. Adjust the cross-section resolution in **Clean Up → Outline Detail**.
+
+Use **Add Outline** to put a border around a flat or raised rune without a surface target. On raised lettering, **Outline Side** places it on the front, back or both. With a bevel enabled, adjust **Outline Embed** to seat the border in the body.
+
+On an attached surface, **Outline** creates a ribbon that follows the mesh. Use **Outline Width** and **Raised Depth** to set its width and thickness.
+
+### Outline cleanup and smoothing
+
+Use **Appearance → Simplify Outline** to reduce excess points in a glyph, especially on traced drawings. Start around 0.3–1% and inspect small holes and curved strokes. In this example, the round openings become more angular as the value increases.
+
+[![A Malachim glyph at 0%, 1% and 5% Simplify Outline, with progressively sharper corners around its four openings](../assets/images/runic/simplify-outline.png){ .docs-shot loading=lazy width=1024 height=406 }](../assets/images/runic/simplify-outline.png)
+
+- **Remove Tiny Details** removes small specks and pinholes. Check that intentional dots and openings survive.
+- **Shape Smoothing** softens uneven edges. High values can shrink thin strokes.
+- **Clean Up → Curved Edge Geometry** adds detail to curves that look faceted.
+
+For spikes or visible artifacts around tight turns, open **Appearance → Clean Up**. Set **Font Repair** to **Safe** and try **Strong** or **Maximum** if needed. Use **Repair Small Corners** for tiny notches between straight edges. Lower **Corner Threshold** if the repair removes deliberate detail.
+
+=== "Before repair"
+
+    [![Triangular artifacts along the inside curve of a raised glyph](../assets/images/runic/font-repair-before-detail.png){ .docs-shot .docs-shot--compact loading=lazy width=670 height=400 }](../assets/images/runic/font-repair-before-detail.png)
+
+=== "After repair"
+
+    [![The same inner curve with a continuous bevel after font repair](../assets/images/runic/font-repair-after-detail.png){ .docs-shot .docs-shot--compact loading=lazy width=670 height=400 }](../assets/images/runic/font-repair-after-detail.png)
+
+## Wear & Damage
+
+Weathering erodes the geometry. Start with a raised rune or solid outline. A surface ribbon needs positive depth. Finish choosing the font, then enable **Wear & Damage → Weathered Runes**. Inspect the result in **Inscription → Final**.
+
+### Geometry method
+
+| Geometry Method | When to use it |
+| --- | --- |
+| **Voxel Remesh · Deep Wear** | For deep erosion. Reduce **Voxel Size** for thin strokes and small gaps. Finer detail takes more time and memory. |
+| **Subdivision · Light Wear** | For lighter damage that keeps the original mesh connected. Increase **Subdivision Level** for finer detail. |
+| **Existing Mesh** | When the mesh already has enough vertices to show the damage. |
+
+The same **Wear Depth** can give very different results. Compare the edges and the openings in the two right-hand columns.
+
+[![Weathering off, subdivision and voxel remeshing at the same wear depth, with a border added in the lower row](../assets/images/runic/wear-methods.png){ .docs-shot loading=lazy width=1500 height=1500 }](../assets/images/runic/wear-methods.png)
+
+### What to weather
+
+With a raised body and a border, choose **Weather → Body and Outline** or **Outline Only**. On a flat rune with a solid border, only the border can wear.
+
+**Link Body & Outline** makes the border follow the body's erosion while keeping its own mesh and material. Turn it off for independent damage. **Smooth Outlines** changes shading only.
+
+[![Two raised runes with weathering off, independent erosion and a border that follows the worn body](../assets/images/runic/wear-linking.png){ .docs-shot loading=lazy width=1500 height=1400 }](../assets/images/runic/wear-linking.png)
+
+Enable **Share Damage on Repeated Runes** to reuse one wear pattern for each distinct glyph. Turn it off for variation between copies, at the cost of more processing time and memory.
+
+### Wear controls
+
+**Wear Depth** sets how much material erodes. **Damage Size** sets the size of the irregularities and **Wear Seed** changes their pattern. Use **Edges Only** to concentrate damage near sharp edges and **Edge Reach** to control how far it spreads.
+
+Wear distances scale with **Rune Size** unless marked **(absolute)**. Check UV seams after deep remeshing. For a shader mask, use the mesh's `runic_wear` point attribute.
 
 ## Materials, UVs, and finished meshes
 
-The **Materials** panel can assign separate materials to:
+In **Materials & UVs**, assign separate materials to **Faces**, **Sides** and **Outline**. Empty side and border slots use the face material. For a ribbon on a surface, empty sides use the outline material.
 
-- **Faces** for front or base rune faces.
-- **Sides** for raised or surface side walls.
-- **Outline** for outline geometry.
+### UV layouts
 
-If a side or outline material is empty, RUNIC reuses the face material.
+Enable **Materials & UVs → Generate UV Map**, then choose a **UV Layout**.
 
-The **Finish** panel includes:
+- **Packed** creates separate islands for texturing or baking. Adjust **UV Margin** and inspect the islands in the UV Editor.
+- **Planar · Shared Direction** projects all runes onto one local plane. Set **Projection Plane** to **XY**, **XZ**, **YZ** or **Automatic**.
+- **Box Projection** chooses a plane per face. Try it when a planar projection stretches the side walls.
 
-- **Generate UV Map** to create and pack UVs for texturing or export.
-- **UV Margin** to control space between packed UV islands.
-- **Create Finished Mesh** to make a separate ordinary mesh copy while leaving the original RUNIC object editable.
-- **Remove RUNIC** to remove RUNIC's procedural setup while keeping the original editable object in the scene. This does not create a finished mesh copy.
+Adjust **Repeat U**, **Repeat V**, **UV Rotation**, **Offset U** and **Offset V** to place the texture. Planar and box projections can overlap.
 
-![Finished RUNIC lettering applied along a sword blade](../assets/images/runic/finished-sword.png){ .docs-shot loading=lazy width=1706 height=691 }
+On a tube, **Outline UVs → Match Layout** uses the main layout. **Along Outline · Length** follows the distance along the border. **Along Outline · Stretch** fits each border into the 0–1 range.
+
+### Triplanar image materials
+
+In **Materials & UVs**, choose an image under **Image for New Material** and click **Create Triplanar Material**. Leave the image empty to try a preview grid. The material blends projections from three axes without changing the UV map.
+
+Use **Assigned Triplanar** to change the image, seam blend, repeat, rotation or offset. Edits affect every object using that material. For export to an application that needs UV textures, bake the result to a UV map first.
+
+### Finishing or removing RUNIC
+
+1. In Object Mode, select the inscription and enable **Viewport**. Resolve any missing surface target first.
+2. Choose **Finish → Create Mesh Copy**. The copy uses the current frame at **Final** detail. Other modifiers use their viewport settings.
+3. Leave **Hide Editable Source** enabled to hide the original in this view layer and in renders. If the option is unavailable, both objects stay visible. Confirm with **Create Mesh Copy**, then check the materials and UV layers.
+4. To edit the inscription again, select the copy and click **Return to Source**. The copy stays in the scene. Make another copy after editing if you need an updated mesh.
+
+[![Finished sword inscription with its face count, assigned material, UVMap and Return to Source button](../assets/images/runic/sword-finish.png){ .docs-shot loading=lazy width=1344 height=815 }](../assets/images/runic/sword-finish.png)
+
+To remove the procedural setup, open the down-arrow menu beside **Render** and choose **Remove RUNIC from Object**. Make a mesh copy first if you want to keep the generated geometry.
+
+## Preview quality and animation
+
+### Draft and Final
+
+In **Inscription**, choose **Draft** to skip wear and reduce wrap, bevel and outline detail while you work. Switch to **Final** to judge surface contact and fine detail. This setting affects all viewport modes, including Rendered. Actual renders and **Create Mesh Copy** use full RUNIC detail.
+
+**Viewport** and **Render** independently switch the RUNIC modifier on or off for each output. Keep **Viewport** enabled for placement checks. Do not keyframe **Draft**. A keyframe or driver on this setting prevents mesh creation.
+
+### Animation
+
+Choose the font, lettering and style before animating. Right-click an animatable value and choose **Insert Keyframe**. You can animate placement, size, depth, wear and UV transforms.
+
+For example, enable **Placement → Taper** on an open path. Keyframe **End Size ×** at 1 on frame 1 and at 0.55 on frame 30. Check the fit at both frames. If **Rune Size** is animated or driven, edit its animation instead of using **Fit Text**.
+
+If an older project shows **Convert RUNIC Animation**, review the warning. **Convert Safe Channels** works on a local copy of the action. Existing destination keys and custom drivers take priority. Check conflicts in the Graph Editor.
 
 ## Personal libraries
 
+Open **My Runes** beside **Browse Fonts** or in the creation panel. Turn off **Weathered Runes** before importing a font or changing its keyboard mapping.
+
+An import applies to the active inscription. To add a library without changing an inscription, make an ordinary object active first. **Blender's Undo does not reverse changes saved to My Runes.**
+
 ### Importing a font
 
-Choose **Import Font File** and select an OTF or TTF font. RUNIC inspects its character map and opens a review gallery.
+1. Choose **My Runes → Import Font File** and select an OTF or TTF file.
+2. Review the characters. **Keep** and **Ignore** control which symbols appear in the picker and in Random mode. They do not remove characters from the font file.
+3. Choose **Text + Symbols** for keyboard input or **Symbols Only** for a library of marks. Enter a name and click **Add to My Runes**.
+4. Select the font under **Browse Fonts → My Runes**.
 
-Use the review gallery to choose whether the library should provide **Text + Symbols** or **Symbols Only**, select the glyphs you need, and save the result as a reusable entry under **My Runes**.
+Before choosing **Replace Existing**, check the affected inscriptions. They can be in more than one scene.
 
 ### Importing hand-drawn symbols
 
-Choose **Import Drawings** and select a PNG, JPG, JPEG, TIFF, or TIF image. The review workflow can treat the image as one rune, find separate marks automatically, or divide a regular sheet into rows and columns.
+Choose **My Runes → Import Drawings** and select a PNG, JPEG or TIFF image. RUNIC converts the artwork to monochrome shapes.
 
-Use the controls to invert artwork, adjust threshold and speck cleanup, join gaps, set padding and cell edges, control tracing detail, and approve or ignore detected runes. RUNIC turns the approved drawings into vector contours and stores them as a reusable personal library.
+| Layout | Use it for |
+| --- | --- |
+| **Single** | One symbol, including any separate strokes or dots. |
+| **Auto Separate** | Individual marks on a page. Increase **Join Nearby** to combine related strokes or lower it to separate neighbours. |
+| **Even Grid** | Regular rows and columns. Match **Rows** and **Columns** to the sheet. Reduce **Cell Padding** if strokes are cut off. |
 
-For a regular sheet like this example, choose **Even Grid** and set the number of rows and columns. Separate dots and strokes within a cell remain part of the same rune.
+For example, a six-by-six grid gives 36 symbols. The five dots in the first cell below belong to one rune. **Even Grid** keeps them together.
 
-![Four hand-drawn symbols from the supplied drawing template](../assets/images/runic/drawing-sheet-example.png){ .docs-shot loading=lazy width=1000 height=354 }
+[![Even Grid detects 36 symbols and compares two traces of a five-dot rune](../assets/images/runic/drawings-grid.png){ .docs-shot .docs-shot--compact loading=lazy width=775 height=999 }](../assets/images/runic/drawings-grid.png)
 
-[![Import Drawings review using Even Grid with one row and four columns, keeping all four symbols](../assets/images/runic/drawing-import-review.png){ .docs-shot loading=lazy width=914 height=647 }](../assets/images/runic/drawing-import-review.png)
+1. Under **Clean the Drawings**, adjust **Ink Detection**. Use **Invert Light and Dark** for pale artwork on a dark page, **Remove Specks** for stray dots and **Close Gaps** for small breaks.
+2. In **Advanced**, raise **Trace Detail** to follow the drawing more closely. For noisy edges, try **Image Preparation → Filtered** and **Trace Smoothing** at 0.35.
+3. Enable **Compare Outlines** and choose a **Preview Rune**. Check thin strokes, small holes and any marks flagged for review.
+4. Review **Keep** and **Ignore** on every page. Enter a name and click **Create Rune Library**. Split large sheets if RUNIC detects more than 256 marks.
+
+### Assigning keyboard keys to drawings
+
+RUNIC assigns keys in import order: **a–z**, then **A–Z**, then **0–9**. Any remaining glyphs are available in **Symbols**.
+
+1. Select an inscription using the hand-drawn font. Turn off **Weathered Runes** on inscriptions using that font. Choose **My Runes → Edit Keyboard Mapping**.
+2. Enter a unique, case-sensitive character beside each mark. Leave a key blank to keep a mark in the symbol picker only. **Quick Assign** replaces assignments on all pages and clears entries beyond the preset.
+3. Review the lettering preview and click **Save Updated OTF** to save the new library revision.
+
+[![Edit Keyboard Mapping with one case-sensitive key per drawing and a page selector](../assets/images/runic/keyboard-map.png){ .docs-shot .docs-shot--compact loading=lazy width=775 height=999 }](../assets/images/runic/keyboard-map.png)
+
+Changing a key can change existing **Text**. **Symbols** keeps the chosen glyphs. Clearing all assignments converts typed lettering on loaded objects using the font to **Symbols**.
+
+### Renaming, exporting, and refreshing personal fonts
+
+Select an inscription using the font, then open **My Runes**.
+
+- **Rename Font** changes the library name and current filename.
+- **Export Current Font** saves a separate copy for other applications. Install that copy and reopen the application after changing a mapping.
+- **Refresh Glyph Previews** rebuilds missing previews. To change the traced shapes themselves, import the drawing again.
+- **Revert Library Revision** restores the previous revision when available. Review the affected inscriptions before confirming.
+
+### Saved project fonts
+
+If **Verify Project Font** appears, compare the project's font with **My Runes**. When the library is missing or different, **Saved with Project** keeps the packed font and existing lettering. You can still adjust placement and appearance.
+
+| To change the lettering | What to do |
+| --- | --- |
+| Keep the original symbols | Restore the matching library and choose **Relink**. |
+| Use a different revision of the same library | Choose **Use Library Revision**. Compare **Current** and **Proposed** before accepting. This changes the inscription, not the library on disk. |
+| Replace an unavailable font | Choose **Browse Fonts**, select another font and check the resulting lettering. |
 
 ## Troubleshooting and support
 
-For common problems, see the [RUNIC FAQ](faq.md).
-
-When reporting a problem, include your Blender version, RUNIC version, operating system, the path or object workflow you used, exact reproduction steps, and the full error message or a screenshot.
+See the [RUNIC FAQ](faq.md) for help with missing symbols, surface fitting, geometry, personal libraries and recovering a hidden inscription.
