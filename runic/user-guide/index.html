@@ -1,0 +1,3391 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Official documentation for BLUE NILE 3D tools, add-ons, resources, and related products.">
+      
+      
+        <meta name="author" content="BLUE NILE 3D">
+      
+      
+        <link rel="canonical" href="https://docs.bluenile.design/runic/user-guide/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../faq/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/brand/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>User Guide - BLUE NILE 3D Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#030307">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#runic-user-guide" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="BLUE NILE 3D Documentation" class="md-header__button md-logo" aria-label="BLUE NILE 3D Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/brand/blue-nile-block-symbol-bone-solid.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BLUE NILE 3D Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              User Guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/bluenile3d/blue-nile-3d-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    bluenile3d/blue-nile-3d-docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="BLUE NILE 3D Documentation" class="md-nav__button md-logo" aria-label="BLUE NILE 3D Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/brand/blue-nile-block-symbol-bone-solid.svg" alt="logo">
+
+    </a>
+    BLUE NILE 3D Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/bluenile3d/blue-nile-3d-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    bluenile3d/blue-nile-3d-docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blender Add-ons
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blender Add-ons
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../old-modifier-menu/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Old Modifier Menu
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Old Modifier Menu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../old-modifier-menu/user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../old-modifier-menu/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RUNIC
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    RUNIC
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-runic-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How RUNIC works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How RUNIC works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#opening-an-older-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opening an older project
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-runic-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating RUNIC objects
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating RUNIC objects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#line-circle-arch-and-single-rune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Line, Circle, Arch, and Single Rune
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#existing-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Existing curve
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#selected-mesh-edges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected mesh edges
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#selected-mesh-faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected mesh faces
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drawing-on-a-mesh-surface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drawing on a mesh surface
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#refining-a-saved-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Refining a saved path
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonts-and-text-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonts and text sources
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fonts and text sources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#choosing-a-font" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing a font
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#random" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Random
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Text
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Symbols
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phrase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phrase
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bundled-font-index" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bundled font index
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#placement-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Placement controls
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Placement controls">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-placement-and-fit-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check Placement and Fit Text
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fit-an-inscription-to-a-blade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fit an inscription to a blade
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit-placement-in-the-viewport" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit Placement in the viewport
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paths-and-edges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paths and edges
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#single-rune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Single Rune
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected faces
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected faces">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#align-runes-to-a-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Align runes to a guide
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rebind-after-editing-a-mesh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rebind after editing a mesh
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-runes-to-a-surface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting runes to a surface
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appearance-and-geometry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appearance and geometry
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Appearance and geometry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#raised-geometry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Raised geometry
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#outlines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outlines
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#outline-cleanup-and-smoothing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outline cleanup and smoothing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wear-damage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wear &amp; Damage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wear &amp; Damage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#geometry-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Geometry method
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-weather" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to weather
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wear-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wear controls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#materials-uvs-and-finished-meshes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Materials, UVs, and finished meshes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Materials, UVs, and finished meshes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uv-layouts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UV layouts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#triplanar-image-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Triplanar image materials
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finishing-or-removing-runic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finishing or removing RUNIC
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preview-quality-and-animation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Preview quality and animation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Preview quality and animation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#draft-and-final" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Draft and Final
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#animation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Animation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#personal-libraries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Personal libraries
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Personal libraries">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#importing-a-font" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importing a font
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#importing-hand-drawn-symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importing hand-drawn symbols
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assigning-keyboard-keys-to-drawings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assigning keyboard keys to drawings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renaming-exporting-and-refreshing-personal-fonts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Renaming, exporting, and refreshing personal fonts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saved-project-fonts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Saved project fonts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting-and-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting and support
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../magic-eye-maker/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Magic Eye Maker
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Magic Eye Maker
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../magic-eye-maker/user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../magic-eye-maker/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../style-thief/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Style Thief
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Style Thief
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../style-thief/user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../style-thief/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node-noodle-nuker/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Node Noodle Nuker
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Node Noodle Nuker
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node-noodle-nuker/user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node-noodle-nuker/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-runic-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How RUNIC works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How RUNIC works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#opening-an-older-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opening an older project
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-runic-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating RUNIC objects
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating RUNIC objects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#line-circle-arch-and-single-rune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Line, Circle, Arch, and Single Rune
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#existing-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Existing curve
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#selected-mesh-edges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected mesh edges
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#selected-mesh-faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected mesh faces
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drawing-on-a-mesh-surface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drawing on a mesh surface
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#refining-a-saved-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Refining a saved path
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonts-and-text-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonts and text sources
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fonts and text sources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#choosing-a-font" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing a font
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#random" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Random
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Text
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Symbols
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phrase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phrase
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bundled-font-index" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bundled font index
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#placement-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Placement controls
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Placement controls">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-placement-and-fit-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check Placement and Fit Text
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fit-an-inscription-to-a-blade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fit an inscription to a blade
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit-placement-in-the-viewport" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit Placement in the viewport
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paths-and-edges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paths and edges
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#single-rune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Single Rune
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#selected-faces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selected faces
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Selected faces">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#align-runes-to-a-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Align runes to a guide
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rebind-after-editing-a-mesh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rebind after editing a mesh
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-runes-to-a-surface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting runes to a surface
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appearance-and-geometry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appearance and geometry
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Appearance and geometry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#raised-geometry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Raised geometry
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#outlines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outlines
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#outline-cleanup-and-smoothing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outline cleanup and smoothing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wear-damage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wear &amp; Damage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wear &amp; Damage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#geometry-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Geometry method
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-weather" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to weather
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wear-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wear controls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#materials-uvs-and-finished-meshes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Materials, UVs, and finished meshes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Materials, UVs, and finished meshes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uv-layouts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UV layouts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#triplanar-image-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Triplanar image materials
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finishing-or-removing-runic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finishing or removing RUNIC
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preview-quality-and-animation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Preview quality and animation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Preview quality and animation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#draft-and-final" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Draft and Final
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#animation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Animation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#personal-libraries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Personal libraries
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Personal libraries">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#importing-a-font" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importing a font
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#importing-hand-drawn-symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importing hand-drawn symbols
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assigning-keyboard-keys-to-drawings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assigning keyboard keys to drawings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renaming-exporting-and-refreshing-personal-fonts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Renaming, exporting, and refreshing personal fonts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saved-project-fonts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Saved project fonts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting-and-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting and support
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="runic-user-guide">RUNIC — User Guide<a class="headerlink" href="#runic-user-guide" title="Permanent link">&para;</a></h1>
+<p>RUNIC places lettering and symbols on editable paths, individual points and mesh faces. You can change the lettering, adjust how it fits the model and make a separate mesh when the design is ready.</p>
+<h2 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h2>
+<p>RUNIC requires Blender 5.2 or later.</p>
+<ol>
+<li>Download the RUNIC ZIP and leave it compressed.</li>
+<li>In Blender, open <strong>Edit → Preferences → Get Extensions</strong>. Choose <strong>Install from Disk</strong> from the upper-right menu and select the ZIP.</li>
+<li>Enable <strong>RUNIC</strong> if needed. In the 3D Viewport, press <code>N</code> and open the <strong>RUNIC</strong> tab.</li>
+</ol>
+<h2 id="how-runic-works">How RUNIC works<a class="headerlink" href="#how-runic-works" title="Permanent link">&para;</a></h2>
+<p>An inscription is the editable RUNIC object. Select it in Object Mode to change the font and lettering in <strong>Inscription</strong>, arrange the runes in <strong>Placement</strong> and adjust their shape in <strong>Appearance</strong>. When the lettering follows a curve, you can still edit the curve itself.</p>
+<p>For a first inscription, try the <a href="../#quick-start">quick start</a>. Select any illustration in this guide to open it at full size.</p>
+<h3 id="opening-an-older-project">Opening an older project<a class="headerlink" href="#opening-an-older-project" title="Permanent link">&para;</a></h3>
+<p>Save a copy of the project first. Opening a file leaves existing inscriptions unchanged. To edit one, select it in Object Mode and click <strong>Update to RUNIC 4</strong> if prompted. Linked objects need a local editable copy.</p>
+<p>If <strong>Verify Project Font</strong> appears, <a href="#saved-project-fonts">check the saved font</a> before replacing it. Check the lettering, surface fit and any <a href="#animation">animation</a>, then run <strong>Check Placement</strong> before saving.</p>
+<h2 id="creating-runic-objects">Creating RUNIC objects<a class="headerlink" href="#creating-runic-objects" title="Permanent link">&para;</a></h2>
+<h3 id="line-circle-arch-and-single-rune">Line, Circle, Arch, and Single Rune<a class="headerlink" href="#line-circle-arch-and-single-rune" title="Permanent link">&para;</a></h3>
+<p>In Object Mode, deselect everything and choose <strong>Line</strong>, <strong>Circle</strong>, <strong>Arch</strong> or <strong>Single Rune</strong>. The first three create editable curves. <strong>Single Rune</strong> places one mark without a path. With an inscription selected, use <strong>Inscription → New Inscription</strong> to add another.</p>
+<p><a href="../../assets/images/runic/creation-modes.png"><img alt="Runes arranged in an arch, around a circle and along a blade, with a single rune on the right" class="docs-shot" height="840" loading="lazy" src="../../assets/images/runic/creation-modes.png" width="1189" /></a></p>
+<h3 id="existing-curve">Existing curve<a class="headerlink" href="#existing-curve" title="Permanent link">&para;</a></h3>
+<p>Select an editable curve in Object Mode and click <strong>Add RUNIC to Selected Curve</strong>. For a curve that follows a mesh, position it near the intended surface, select only the curve and mesh, then click <strong>Add RUNIC to Curve on Surface</strong>.</p>
+<h3 id="selected-mesh-edges">Selected mesh edges<a class="headerlink" href="#selected-mesh-edges" title="Permanent link">&para;</a></h3>
+<p>In Edit Mode, use Edge Select to select one continuous, unbranched chain or loop. Choose <strong>RUNES along Selected Edges</strong>. RUNIC creates a separate editable curve attached to the mesh. Changing the edge selection later does not redraw the curve.</p>
+<h3 id="selected-mesh-faces">Selected mesh faces<a class="headerlink" href="#selected-mesh-faces" title="Permanent link">&para;</a></h3>
+<p>In Edit Mode, use Face Select to select the faces and click <strong>RUNES on Selected Faces</strong>. RUNIC creates one editable object with a position on each face. You can <a href="#selected-faces">group faces, adjust the fit or change the selection</a> later.</p>
+<h3 id="drawing-on-a-mesh-surface">Drawing on a mesh surface<a class="headerlink" href="#drawing-on-a-mesh-surface" title="Permanent link">&para;</a></h3>
+<p>Select a mesh in Object Mode and choose <strong>Draw RUNES on Surface</strong>. Draw one continuous stroke. When you release it, <strong>Refine Drawn Path</strong> opens.</p>
+<ul>
+<li><strong>Smooth</strong> reduces jitter. <strong>Decimate</strong> reduces the number of control points. A value of 50% does not mean half the points will be removed.</li>
+<li><strong>Preserve Corners</strong> keeps deliberate changes in direction. Both endpoints stay fixed.</li>
+<li><strong>Original</strong> shows the starting path. Set both sliders to zero to keep every sample. Use <strong>Update Preview</strong> if the preview is waiting for an update.</li>
+</ul>
+<p><a href="../../assets/images/runic/refine-path.png"><img alt="Refine Drawn Path with Preserve Corners enabled and 347 samples reduced to 26 control points" class="docs-shot" height="704" loading="lazy" src="../../assets/images/runic/refine-path.png" width="1122" /></a></p>
+<p>Click <strong>Apply</strong> to create the inscription or <strong>Cancel</strong> to discard the stroke. If the stroke crosses a gap, check where the preview stops before choosing <strong>Use This Segment</strong>. To start again, enable <strong>Redraw on confirm</strong> and confirm.</p>
+<h3 id="refining-a-saved-path">Refining a saved path<a class="headerlink" href="#refining-a-saved-path" title="Permanent link">&para;</a></h3>
+<p>Select the inscription and open <strong>Placement → Drawn Path → Refine Path</strong>. Use <strong>Restore Drawn Stroke</strong> to start from the original samples. If you have edited the curve, confirm <strong>Replace my path edits</strong> only if you want to discard those edits.</p>
+<p>Choose <strong>Use Current Path</strong> to refine the edited curve instead. Applying this change replaces the saved starting path. Duplicate the inscription first if you want both versions.</p>
+<p><a href="../../assets/images/runic/sword-refine.png"><img alt="Restore Drawn Stroke on a sword blade, reducing 417 samples to 11 control points" class="docs-shot" height="815" loading="lazy" src="../../assets/images/runic/sword-refine.png" width="1344" /></a></p>
+<p>Refinement needs one open Bézier or Poly spline. If the surface has changed, check the new projection before accepting it. Run <strong>Check Placement</strong> again after changing the length of the path.</p>
+<h2 id="fonts-and-text-sources">Fonts and text sources<a class="headerlink" href="#fonts-and-text-sources" title="Permanent link">&para;</a></h2>
+<h3 id="choosing-a-font">Choosing a font<a class="headerlink" href="#choosing-a-font" title="Permanent link">&para;</a></h3>
+<p>In <strong>Inscription → Browse Fonts</strong>, search by font name, glyph, key or character code. Use <strong>Can type</strong> for keyboard input or <strong>Has phrases</strong> for prepared sequences. Select a card to preview the lettering, then click <strong>Use Selected Font</strong>. This also saves changes to <strong>Favourites</strong>.</p>
+<p><a href="../../assets/images/runic/browse-fonts.png"><img alt="Browse Fonts showing the Elder Futhark preview and filters for typing, phrases, favourites and recent fonts" class="docs-shot" height="810" loading="lazy" src="../../assets/images/runic/browse-fonts.png" width="1370" /></a></p>
+<p>RUNIC remembers <strong>Text</strong> and <strong>Symbols</strong> separately for each font on each inscription. Switch back to the same font and mode to recover your lettering.</p>
+<h3 id="random">Random<a class="headerlink" href="#random" title="Permanent link">&para;</a></h3>
+<p>Set <strong>Length</strong> to choose how many symbols to generate along a path. Change <strong>Seed</strong> to try another arrangement. With the same font, symbol selection and length, the same seed reproduces the sequence. On faces, RUNIC fills the available positions. <strong>Single Rune</strong> generates one mark.</p>
+<h3 id="text">Text<a class="headerlink" href="#text" title="Permanent link">&para;</a></h3>
+<p>Type in <strong>Text</strong>, or in <strong>Rune</strong> for a single mark. A key can produce a symbol instead of a letter. If a font has no keyboard mapping, use <strong>Symbols</strong>.</p>
+<h3 id="symbols">Symbols<a class="headerlink" href="#symbols" title="Permanent link">&para;</a></h3>
+<p>Click <strong>Edit Symbols</strong> to choose individual glyphs, or <strong>Choose Rune</strong> for a single mark. Each number in the strip identifies a position in the sequence.</p>
+<ol>
+<li>Use <strong>Append</strong> to add a glyph at the end. <strong>Insert Before</strong> adds one before the selected position.</li>
+<li>To change one rune, click its number or set <strong>Slot</strong>. With <strong>Replace Selected</strong> active, pick a replacement. Select the next position explicitly if you want to replace another rune.</li>
+<li>Use <strong>Move Left</strong>, <strong>Move Right</strong> or <strong>Remove</strong> to adjust the sequence. Click <strong>Apply</strong> to keep the changes or press <code>Esc</code> to discard the edits made in the dialog.</li>
+</ol>
+<p><a href="../../assets/images/runic/replace-symbol.png"><img alt="Edit Symbols with slot 2 selected for replacement in a four-rune inscription" class="docs-shot" height="810" loading="lazy" src="../../assets/images/runic/replace-symbol.png" width="1370" /></a></p>
+<p><strong>Remove Last</strong> and <strong>Clear All</strong> in the sidebar act immediately. If a new font shows <strong>Substituted positions</strong> or <strong>Missing glyphs at positions</strong>, check those slots in <strong>Edit Symbols</strong>.</p>
+<p>On selected faces, <strong>Repeat to Fill</strong> repeats a short <strong>Text</strong> or <strong>Symbols</strong> sequence. For example, three symbols on eight faces give <strong>ABCABCAB</strong>. With repeating off, the last five faces stay empty. If you reduce the number of faces, RUNIC keeps the extra symbols in the draft.</p>
+<h3 id="phrase">Phrase<a class="headerlink" href="#phrase" title="Permanent link">&para;</a></h3>
+<p>Choose <strong>Phrase</strong> and select a prepared sequence from the <strong>Phrase Bank</strong>. For example, try <strong>Kylver rune row</strong> with <strong>Elder Futhark</strong>. This mode is available for fonts with phrases on paths and on face selections with at least two placements.</p>
+<h3 id="bundled-font-index">Bundled font index<a class="headerlink" href="#bundled-font-index" title="Permanent link">&para;</a></h3>
+<p>Expand a category to check which fonts support typing. <strong>Symbols</strong> counts the glyphs in the picker. <strong>Phrases</strong> counts the prepared choices. Your imported fonts are listed separately in <a href="#personal-libraries">My Runes</a>.</p>
+<details class="note">
+<summary>Historical</summary>
+<table>
+<thead>
+<tr>
+<th>Font</th>
+<th>Text</th>
+<th style="text-align: right;">Symbols</th>
+<th style="text-align: right;">Phrases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anatolian Hieroglyphs</td>
+<td>—</td>
+<td style="text-align: right;">583</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Bamum</td>
+<td>—</td>
+<td style="text-align: right;">655</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Coelbren y Beirdd</td>
+<td>—</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Duployan</td>
+<td>—</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>EBH Runes</td>
+<td>Yes</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Egyptian Hieroglyphs</td>
+<td>—</td>
+<td style="text-align: right;">1,071</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Elder Futhark</td>
+<td>—</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Glagolitic</td>
+<td>—</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>KEIL Cuneiforms</td>
+<td>Yes</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Khitan Seal Glyphs</td>
+<td>—</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Mayan</td>
+<td>Yes</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Meroitic</td>
+<td>—</td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Naxi Pictographs</td>
+<td>—</td>
+<td style="text-align: right;">2,164</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Nüshu</td>
+<td>—</td>
+<td style="text-align: right;">396</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Ogham Lithic</td>
+<td>—</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Old North Arabian</td>
+<td>—</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Old South Arabian</td>
+<td>—</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Phags-pa Book</td>
+<td>—</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Phags-pa Tibetan</td>
+<td>—</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Runic</td>
+<td>—</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Runic Beagnoth</td>
+<td>—</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Runic Ruled</td>
+<td>—</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Sani Yi Symbols</td>
+<td>—</td>
+<td style="text-align: right;">2,887</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Shuishu Symbols</td>
+<td>—</td>
+<td style="text-align: right;">471</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="note">
+<summary>Magical</summary>
+<table>
+<thead>
+<tr>
+<th>Font</th>
+<th>Text</th>
+<th style="text-align: right;">Symbols</th>
+<th style="text-align: right;">Phrases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alphabet of the Genii</td>
+<td>Yes</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Ancient Runes</td>
+<td>—</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Angelic</td>
+<td>Yes</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Barddas Runes</td>
+<td>Yes</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Celestial B</td>
+<td>Yes</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Coptic</td>
+<td>Yes</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Daggers</td>
+<td>Yes</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Enochian</td>
+<td>Yes</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Hebrew Esoteric</td>
+<td>Yes</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Malachim A</td>
+<td>Yes</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Meroitic Hieroglyphics</td>
+<td>Yes</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Occult Symbols</td>
+<td>Yes</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Pantheus Voarchadumia</td>
+<td>Yes</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Passing River B</td>
+<td>Yes</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Pecti-Wita Runes</td>
+<td>Yes</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Phoenician</td>
+<td>—</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Pictish Swirl</td>
+<td>Yes</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Theban A</td>
+<td>Yes</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Theban B</td>
+<td>Yes</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Theban C</td>
+<td>Yes</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="note">
+<summary>Latin</summary>
+<table>
+<thead>
+<tr>
+<th>Font</th>
+<th>Text</th>
+<th style="text-align: right;">Symbols</th>
+<th style="text-align: right;">Phrases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1458 Gutenberg</td>
+<td>Yes</td>
+<td style="text-align: right;">344</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1483 Koberger</td>
+<td>Yes</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1501 Manutius</td>
+<td>Yes</td>
+<td style="text-align: right;">506</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1513 Prayer Book</td>
+<td>Yes</td>
+<td style="text-align: right;">196</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1518 Neudoerffer Fraktur</td>
+<td>Yes</td>
+<td style="text-align: right;">260</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1520 Gilgengart</td>
+<td>Yes</td>
+<td style="text-align: right;">159</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1999 Anglaise</td>
+<td>Yes</td>
+<td style="text-align: right;">297</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>1999 Carolina</td>
+<td>Yes</td>
+<td style="text-align: right;">164</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>2000 Bastarda</td>
+<td>Yes</td>
+<td style="text-align: right;">170</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>2000 Uncialis</td>
+<td>Yes</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>2001 Rotunda Formata</td>
+<td>Yes</td>
+<td style="text-align: right;">208</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>2003 Lombarden</td>
+<td>Yes</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Beowulf</td>
+<td>Yes</td>
+<td style="text-align: right;">154</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Cerne</td>
+<td>Yes</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Cissanthemos</td>
+<td>Yes</td>
+<td style="text-align: right;">162</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Eadui</td>
+<td>Yes</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>EBH Initials</td>
+<td>Yes</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>EBH Runes</td>
+<td>Yes</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Joscelyn</td>
+<td>Yes</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Parker Chronicle</td>
+<td>Yes</td>
+<td style="text-align: right;">159</td>
+<td style="text-align: right;">20</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="note">
+<summary>Fictional</summary>
+<table>
+<thead>
+<tr>
+<th>Font</th>
+<th>Text</th>
+<th style="text-align: right;">Symbols</th>
+<th style="text-align: right;">Phrases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aelfa</td>
+<td>Yes</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Attack Position</td>
+<td>Yes</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>Auraboo</td>
+<td>Yes</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Aurebesh Bloops</td>
+<td>Yes</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Aurebesh Calligraphy</td>
+<td>Yes</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Brakiri</td>
+<td>Yes</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Centauri</td>
+<td>Yes</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Elfic Caslin</td>
+<td>Yes</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Goblin</td>
+<td>Yes</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Goblin Vertical</td>
+<td>Yes</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Greifswalder Tengwar</td>
+<td>Yes</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Kilrathi</td>
+<td>Yes</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Krell</td>
+<td>Yes</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Kromagg</td>
+<td>Yes</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Mando</td>
+<td>Yes</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Moon Runes</td>
+<td>—</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Naboo</td>
+<td>Yes</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Stargate</td>
+<td>Yes</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Tengwar Gandalf</td>
+<td>Yes</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Tengwar Parmaite</td>
+<td>—</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Tirion Sarati</td>
+<td>Yes</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="note">
+<summary>Decorative</summary>
+<table>
+<thead>
+<tr>
+<th>Font</th>
+<th>Text</th>
+<th style="text-align: right;">Symbols</th>
+<th style="text-align: right;">Phrases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interlace Set</td>
+<td>—</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Knots Zoo Dark</td>
+<td>—</td>
+<td style="text-align: right;">711</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Knots Zoo Holy</td>
+<td>—</td>
+<td style="text-align: right;">697</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Knots Zoo Rustic</td>
+<td>—</td>
+<td style="text-align: right;">693</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Knots Zoo Teeth</td>
+<td>—</td>
+<td style="text-align: right;">693</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+</details>
+<h2 id="placement-controls">Placement controls<a class="headerlink" href="#placement-controls" title="Permanent link">&para;</a></h2>
+<h3 id="check-placement-and-fit-text">Check Placement and Fit Text<a class="headerlink" href="#check-placement-and-fit-text" title="Permanent link">&para;</a></h3>
+<p>In Object Mode, leave <strong>Viewport</strong> enabled and click <strong>Placement → Check Placement</strong>. <strong>Last check</strong> shows how many visible runes fit and which positions were skipped. Spaces take up room but do not count as visible runes. Check again after editing the curve, changing other modifiers or moving to a different frame.</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Placement control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Along an open path</td>
+<td><strong>Fit Text</strong> adjusts <strong>Rune Size</strong> while keeping the spacing, taper and style settings. It can enlarge or reduce the lettering.</td>
+</tr>
+<tr>
+<td>Around a single loop</td>
+<td><strong>Fill Closed Path</strong> spreads the runes around the circumference.</td>
+</tr>
+<tr>
+<td>Across selected faces</td>
+<td><strong>Fit Faces</strong> sizes each rune to its face or group.</td>
+</tr>
+<tr>
+<td>To reset the overall proportions</td>
+<td><strong>Reset Proportions</strong> recalculates size, depth, bevel and related settings. On paths it also resets spacing and offsets. On faces it selects <strong>Fit Faces</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>If the check reports missing positions, see <a href="../faq/#why-are-some-runes-missing">Why are some runes missing?</a>.</p>
+<h3 id="fit-an-inscription-to-a-blade">Fit an inscription to a blade<a class="headerlink" href="#fit-an-inscription-to-a-blade" title="Permanent link">&para;</a></h3>
+<ol>
+<li><a href="#drawing-on-a-mesh-surface">Draw a path</a> from the guard towards the tip. Choose the font and symbols for the blade.</li>
+<li>In <strong>Placement</strong>, choose <strong>Anchor → Middle</strong> to centre each rune across the line and <strong>Align → Center</strong> to centre the row along it.</li>
+<li>Enable <strong>Taper</strong> below <strong>Rune Size</strong>. Set <strong>Start Size ×</strong> to 1 and <strong>End Size ×</strong> to 0.55 to taper down to 55% of the base size at the tip. Turn off <strong>Follow Reading Direction</strong> to keep the small end at the tip when you reverse the lettering.</li>
+<li>Click <strong>Check Placement</strong>, then <strong>Fit Text</strong>. If the tip is too narrow, pull <strong>End</strong> back with <strong>Edit Placement</strong>, apply the change and fit again.</li>
+</ol>
+<p>In this example, only 38 of 72 runes fit at the original size. <strong>Fit Text</strong> reduces <strong>Rune Size</strong> from 0.06 to about 0.033 so all 72 fit with the same taper.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Before fitting · 38 of 72</label><label for="__tabbed_1_2">After fitting · 72 of 72</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><a href="../../assets/images/runic/sword-check.png"><img alt="Check Placement reports 34 runes beyond the ends of the blade at Rune Size 0.06" class="docs-shot" height="815" loading="lazy" src="../../assets/images/runic/sword-check.png" width="1344" /></a></p>
+</div>
+<div class="tabbed-block">
+<p><a href="../../assets/images/runic/sword-fit.png"><img alt="All 72 runes fit on the blade with the end size still set to 0.55" class="docs-shot" height="815" loading="lazy" src="../../assets/images/runic/sword-fit.png" width="1344" /></a></p>
+</div>
+</div>
+</div>
+<h3 id="edit-placement-in-the-viewport">Edit Placement in the viewport<a class="headerlink" href="#edit-placement-in-the-viewport" title="Permanent link">&para;</a></h3>
+<p>For a path with one spline, select the inscription in Object Mode and click <strong>Placement → Edit Placement</strong>. Drag <strong>Across</strong> to move the row sideways or click the arrow to reverse the reading direction.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Open path</label><label for="__tabbed_2_2">Closed path</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Drag <strong>Start</strong> and <strong>End</strong> along the path to set the usable range. Enable <strong>Taper</strong> first to adjust the two <strong>Size</strong> handles.</p>
+<p><a href="../../assets/images/runic/placement-handles.png"><img alt="Open path with Start, End, Across, direction and two Size handles" class="docs-shot" height="704" loading="lazy" src="../../assets/images/runic/placement-handles.png" width="1122" /></a></p>
+</div>
+<div class="tabbed-block">
+<p>Drag <strong>Phase</strong> to move the first rune around the loop. Turn off <strong>Fill Closed Path</strong> to use the original spacing around only part of the loop.</p>
+<p><a href="../../assets/images/runic/loop-placement.png"><img alt="Phase handle on a closed loop with the direction arrow and Across handle" class="docs-shot" height="704" loading="lazy" src="../../assets/images/runic/loop-placement.png" width="1122" /></a></p>
+</div>
+</div>
+</div>
+<p>Hold <code>Shift</code> for finer movement. Click <strong>Apply</strong> or press <code>Enter</code> to keep the changes. Press <code>Esc</code> to restore the starting values. Keyframed or driven controls have no draggable handles.</p>
+<h3 id="paths-and-edges">Paths and edges<a class="headerlink" href="#paths-and-edges" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Start</strong> and <strong>End</strong></td>
+<td>Set the usable part of an open path. Values of 0.1 and 0.9 use the middle 80%. Reversing the text keeps the same section.</td>
+</tr>
+<tr>
+<td><strong>Align</strong></td>
+<td>Places the row at the start, centre or end of that range. <strong>Original</strong> uses the font's own character positions.</td>
+</tr>
+<tr>
+<td><strong>Anchor</strong></td>
+<td>Places the path at the font's <strong>Baseline</strong> or the visible <strong>Bottom</strong>, <strong>Middle</strong> or <strong>Top</strong> of each glyph.</td>
+</tr>
+<tr>
+<td><strong>Move Along Path</strong> and <strong>Move Across Path</strong></td>
+<td>Slide the whole row along the path or shift it sideways.</td>
+</tr>
+<tr>
+<td><strong>Character Spacing</strong> and <strong>Word Spacing</strong></td>
+<td>Change the gaps between glyphs, or between words in Text and Phrase modes.</td>
+</tr>
+<tr>
+<td><strong>Roll Around Path</strong> and <strong>Spin Each Rune</strong></td>
+<td>Roll the lettering around the path or turn each rune in its own plane.</td>
+</tr>
+<tr>
+<td><strong>Keep Clear of Ends</strong></td>
+<td>Keeps the full width of each glyph inside the range. Increase <strong>End Clearance</strong> for extra space.</td>
+</tr>
+<tr>
+<td><strong>Avoid Sharp Corners</strong></td>
+<td>Skips glyphs that would straddle a bend sharper than <strong>Corner Sharpness</strong>. For paths without a surface target, <strong>Corner Clearance</strong> reserves extra space around the bend.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Taper</strong> varies rune size across the active range. <strong>Falloff</strong> of 1 changes size evenly. Lower values concentrate the change near the start, higher values near the end. <strong>Follow Reading Direction</strong> makes the taper reverse with the text.</p>
+<p>On several open splines, the range and taper use the combined length. Use the sidebar for these paths. Separate mixed open and closed splines to fit the open paths or fill a single loop.</p>
+<p>In <strong>Appearance</strong>, enable <strong>Show Path Guide</strong> to see the path points in the viewport. Adjust their size with <strong>Guide Radius</strong>.</p>
+<h3 id="single-rune">Single Rune<a class="headerlink" href="#single-rune" title="Permanent link">&para;</a></h3>
+<p>Move, rotate or scale the object directly. In <strong>Placement</strong>, use <strong>Rune Size</strong>, <strong>Rotate Rune</strong> and <strong>Spin Each Rune</strong> to adjust the mark.</p>
+<h2 id="selected-faces">Selected faces<a class="headerlink" href="#selected-faces" title="Permanent link">&para;</a></h2>
+<p>In <strong>Placement</strong>, set <strong>Faces per Rune</strong> to group neighbouring faces. A value of 2 places one rune across each pair. Disconnected faces and sharply folded regions stay separate. Check <strong>Rune placements</strong> after grouping.</p>
+<ul>
+<li><strong>Fixed</strong> uses one <strong>Rune Size</strong> for all positions.</li>
+<li><strong>Fit Faces</strong> scales each rune to its face or group. <strong>Fit Visible Glyphs</strong> measures the visible shape instead of the font's overall size. Increase <strong>Face Margin</strong> to leave more space around each rune.</li>
+<li><strong>Rotate Rune</strong> turns the symbol within the face. Use <strong>Surface → Face Offset</strong> to move it along the face normal.</li>
+</ul>
+<h3 id="align-runes-to-a-guide">Align runes to a guide<a class="headerlink" href="#align-runes-to-a-guide" title="Permanent link">&para;</a></h3>
+<p>In <strong>Surface</strong>, choose <strong>Upright</strong> to keep a consistent orientation relative to the source object, or <strong>Follow Faces</strong> to follow a connected strip such as a helmet rim.</p>
+<p>For a specific direction, choose <strong>Guide Curve</strong> and assign a Bézier curve, Poly curve or edge-only mesh as the <strong>Direction Guide</strong>. Choose <strong>Horizontal</strong> or <strong>Vertical</strong> to set which axis follows the guide. Try <strong>Align Neighbor Directions</strong> if adjacent runes flip.</p>
+<p>Enable <strong>Use Modified Surface</strong> to follow face positions and normals after modifiers such as Shrinkwrap. Click <strong>Refresh Face Alignment</strong> after editing the guide or source modifiers. Alignment turns each rune in place. To bend the rune itself, use <a href="#fitting-runes-to-a-surface">Wrap</a>.</p>
+<h3 id="rebind-after-editing-a-mesh">Rebind after editing a mesh<a class="headerlink" href="#rebind-after-editing-a-mesh" title="Permanent link">&para;</a></h3>
+<p>If the face order changes or you want to use different faces, keep the inscription and replace its selection.</p>
+<ol>
+<li>On the original or replacement mesh, select the new faces in Edit Mode.</li>
+<li>Choose <strong>Rebind from Selected Faces</strong> and pick the existing inscription.</li>
+<li>Check the new placement count and face order, then click <strong>Rebind</strong>.</li>
+<li>Select the inscription and run <strong>Check Placement</strong>. Check <strong>Repeat to Fill</strong> if you now have more faces than symbols.</li>
+</ol>
+<p><a href="../../assets/images/runic/rebind-faces.png"><img alt="Rebind from Selected Faces previews a change from six placements to four and shows the new reading order" class="docs-shot" height="704" loading="lazy" src="../../assets/images/runic/rebind-faces.png" width="1122" /></a></p>
+<h2 id="fitting-runes-to-a-surface">Fitting runes to a surface<a class="headerlink" href="#fitting-runes-to-a-surface" title="Permanent link">&para;</a></h2>
+<p>Select an inscription and choose a mesh under <strong>Surface → Surface Target</strong>. You can also select the inscription and a mesh together and click <strong>Attach to Selected Surface</strong>. Use <strong>Change Surface</strong> to switch targets or <strong>Detach from Surface</strong> to remove the attachment without losing the path.</p>
+<p>On face inscriptions, the source mesh determines the placement and direction. A separate <strong>Surface Target</strong> determines how the lettering fits the surface.</p>
+<ul>
+<li><strong>Clean</strong> keeps each rune rigid. Start here for hard-surface models.</li>
+<li><strong>Wrap</strong> bends the geometry to follow the target. Use it where a flat rune would lift away from a curved surface.</li>
+</ul>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">Before Wrap</label><label for="__tabbed_3_2">After Wrap</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><a href="../../assets/images/runic/surface-before-wrap.png"><img alt="Edges of the runes extending away from a curved sword grip" class="docs-shot" height="875" loading="lazy" src="../../assets/images/runic/surface-before-wrap.png" width="1289" /></a></p>
+</div>
+<div class="tabbed-block">
+<p><a href="../../assets/images/runic/surface-after-wrap.png"><img alt="The same runes following the curved surface of the grip" class="docs-shot" height="880" loading="lazy" src="../../assets/images/runic/surface-after-wrap.png" width="1272" /></a></p>
+</div>
+</div>
+</div>
+<p>Use <strong>Surface Lift</strong> to move the lettering away from or into the target. For a closer fit in <strong>Wrap</strong>, enable <strong>Refine Wrap Geometry</strong> and start with <strong>Wrap Detail</strong> at 2.</p>
+<p><strong>Project from Rune Face</strong> looks in both directions along each rune's placement axis. Reduce <strong>Projection Distance</strong> or <strong>Max Surface Angle</strong> if strokes jump to the far side of a thin object. Zero distance selects an automatic limit. Where no suitable surface is found, the points remain in the rune's original plane. Turn off <strong>Project from Rune Face</strong> to use the nearest surface instead.</p>
+<h2 id="appearance-and-geometry">Appearance and geometry<a class="headerlink" href="#appearance-and-geometry" title="Permanent link">&para;</a></h2>
+<p>In <strong>Appearance</strong>, choose <strong>Flat</strong> for filled faces, <strong>Raised</strong> for solid lettering or <strong>Outline</strong> for the border alone.</p>
+<h3 id="raised-geometry">Raised geometry<a class="headerlink" href="#raised-geometry" title="Permanent link">&para;</a></h3>
+<p><strong>Raised Depth</strong> sets the thickness. <strong>Reverse Depth</strong> extends the rune on the opposite side of its base. It does not cut into another mesh. For engraved lettering, use a <a href="#finishing-or-removing-runic">mesh copy</a> as a Boolean cutter.</p>
+<p>Without a surface target, <strong>Front Face Scale</strong> changes the width of the front of each raised rune. To make successive runes smaller along a curve, use <strong>Placement → Taper</strong> instead.</p>
+<p>Enable <strong>Bevel</strong> to round the edges. Start with a small <strong>Bevel Width</strong> on thin strokes. One segment gives a chamfer. Increase <strong>Segments</strong> for a rounded edge and adjust <strong>Bevel Shape</strong> to change its profile. <strong>Smooth Sides</strong> smooths the side walls while keeping the front and back faces sharp.</p>
+<h3 id="outlines">Outlines<a class="headerlink" href="#outlines" title="Permanent link">&para;</a></h3>
+<p>Without a surface target, <strong>Outline</strong> creates a tube. Choose a <strong>Round</strong>, <strong>Square</strong> or <strong>Star</strong> profile, then set <strong>Outline Width</strong>. Adjust the cross-section resolution in <strong>Clean Up → Outline Detail</strong>.</p>
+<p>Use <strong>Add Outline</strong> to put a border around a flat or raised rune without a surface target. On raised lettering, <strong>Outline Side</strong> places it on the front, back or both. With a bevel enabled, adjust <strong>Outline Embed</strong> to seat the border in the body.</p>
+<p>On an attached surface, <strong>Outline</strong> creates a ribbon that follows the mesh. Use <strong>Outline Width</strong> and <strong>Raised Depth</strong> to set its width and thickness.</p>
+<h3 id="outline-cleanup-and-smoothing">Outline cleanup and smoothing<a class="headerlink" href="#outline-cleanup-and-smoothing" title="Permanent link">&para;</a></h3>
+<p>Use <strong>Appearance → Simplify Outline</strong> to reduce excess points in a glyph, especially on traced drawings. Start around 0.3–1% and inspect small holes and curved strokes. In this example, the round openings become more angular as the value increases.</p>
+<p><a href="../../assets/images/runic/simplify-outline.png"><img alt="A Malachim glyph at 0%, 1% and 5% Simplify Outline, with progressively sharper corners around its four openings" class="docs-shot" height="406" loading="lazy" src="../../assets/images/runic/simplify-outline.png" width="1024" /></a></p>
+<ul>
+<li><strong>Remove Tiny Details</strong> removes small specks and pinholes. Check that intentional dots and openings survive.</li>
+<li><strong>Shape Smoothing</strong> softens uneven edges. High values can shrink thin strokes.</li>
+<li><strong>Clean Up → Curved Edge Geometry</strong> adds detail to curves that look faceted.</li>
+</ul>
+<p>For spikes or visible artifacts around tight turns, open <strong>Appearance → Clean Up</strong>. Set <strong>Font Repair</strong> to <strong>Safe</strong> and try <strong>Strong</strong> or <strong>Maximum</strong> if needed. Use <strong>Repair Small Corners</strong> for tiny notches between straight edges. Lower <strong>Corner Threshold</strong> if the repair removes deliberate detail.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:2"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><input id="__tabbed_4_2" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">Before repair</label><label for="__tabbed_4_2">After repair</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><a href="../../assets/images/runic/font-repair-before-detail.png"><img alt="Triangular artifacts along the inside curve of a raised glyph" class="docs-shot docs-shot--compact" height="400" loading="lazy" src="../../assets/images/runic/font-repair-before-detail.png" width="670" /></a></p>
+</div>
+<div class="tabbed-block">
+<p><a href="../../assets/images/runic/font-repair-after-detail.png"><img alt="The same inner curve with a continuous bevel after font repair" class="docs-shot docs-shot--compact" height="400" loading="lazy" src="../../assets/images/runic/font-repair-after-detail.png" width="670" /></a></p>
+</div>
+</div>
+</div>
+<h2 id="wear-damage">Wear &amp; Damage<a class="headerlink" href="#wear-damage" title="Permanent link">&para;</a></h2>
+<p>Weathering erodes the geometry. Start with a raised rune or solid outline. A surface ribbon needs positive depth. Finish choosing the font, then enable <strong>Wear &amp; Damage → Weathered Runes</strong>. Inspect the result in <strong>Inscription → Final</strong>.</p>
+<h3 id="geometry-method">Geometry method<a class="headerlink" href="#geometry-method" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Geometry Method</th>
+<th>When to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Voxel Remesh · Deep Wear</strong></td>
+<td>For deep erosion. Reduce <strong>Voxel Size</strong> for thin strokes and small gaps. Finer detail takes more time and memory.</td>
+</tr>
+<tr>
+<td><strong>Subdivision · Light Wear</strong></td>
+<td>For lighter damage that keeps the original mesh connected. Increase <strong>Subdivision Level</strong> for finer detail.</td>
+</tr>
+<tr>
+<td><strong>Existing Mesh</strong></td>
+<td>When the mesh already has enough vertices to show the damage.</td>
+</tr>
+</tbody>
+</table>
+<p>The same <strong>Wear Depth</strong> can give very different results. Compare the edges and the openings in the two right-hand columns.</p>
+<p><a href="../../assets/images/runic/wear-methods.png"><img alt="Weathering off, subdivision and voxel remeshing at the same wear depth, with a border added in the lower row" class="docs-shot" height="1500" loading="lazy" src="../../assets/images/runic/wear-methods.png" width="1500" /></a></p>
+<h3 id="what-to-weather">What to weather<a class="headerlink" href="#what-to-weather" title="Permanent link">&para;</a></h3>
+<p>With a raised body and a border, choose <strong>Weather → Body and Outline</strong> or <strong>Outline Only</strong>. On a flat rune with a solid border, only the border can wear.</p>
+<p><strong>Link Body &amp; Outline</strong> makes the border follow the body's erosion while keeping its own mesh and material. Turn it off for independent damage. <strong>Smooth Outlines</strong> changes shading only.</p>
+<p><a href="../../assets/images/runic/wear-linking.png"><img alt="Two raised runes with weathering off, independent erosion and a border that follows the worn body" class="docs-shot" height="1400" loading="lazy" src="../../assets/images/runic/wear-linking.png" width="1500" /></a></p>
+<p>Enable <strong>Share Damage on Repeated Runes</strong> to reuse one wear pattern for each distinct glyph. Turn it off for variation between copies, at the cost of more processing time and memory.</p>
+<h3 id="wear-controls">Wear controls<a class="headerlink" href="#wear-controls" title="Permanent link">&para;</a></h3>
+<p><strong>Wear Depth</strong> sets how much material erodes. <strong>Damage Size</strong> sets the size of the irregularities and <strong>Wear Seed</strong> changes their pattern. Use <strong>Edges Only</strong> to concentrate damage near sharp edges and <strong>Edge Reach</strong> to control how far it spreads.</p>
+<p>Wear distances scale with <strong>Rune Size</strong> unless marked <strong>(absolute)</strong>. Check UV seams after deep remeshing. For a shader mask, use the mesh's <code>runic_wear</code> point attribute.</p>
+<h2 id="materials-uvs-and-finished-meshes">Materials, UVs, and finished meshes<a class="headerlink" href="#materials-uvs-and-finished-meshes" title="Permanent link">&para;</a></h2>
+<p>In <strong>Materials &amp; UVs</strong>, assign separate materials to <strong>Faces</strong>, <strong>Sides</strong> and <strong>Outline</strong>. Empty side and border slots use the face material. For a ribbon on a surface, empty sides use the outline material.</p>
+<h3 id="uv-layouts">UV layouts<a class="headerlink" href="#uv-layouts" title="Permanent link">&para;</a></h3>
+<p>Enable <strong>Materials &amp; UVs → Generate UV Map</strong>, then choose a <strong>UV Layout</strong>.</p>
+<ul>
+<li><strong>Packed</strong> creates separate islands for texturing or baking. Adjust <strong>UV Margin</strong> and inspect the islands in the UV Editor.</li>
+<li><strong>Planar · Shared Direction</strong> projects all runes onto one local plane. Set <strong>Projection Plane</strong> to <strong>XY</strong>, <strong>XZ</strong>, <strong>YZ</strong> or <strong>Automatic</strong>.</li>
+<li><strong>Box Projection</strong> chooses a plane per face. Try it when a planar projection stretches the side walls.</li>
+</ul>
+<p>Adjust <strong>Repeat U</strong>, <strong>Repeat V</strong>, <strong>UV Rotation</strong>, <strong>Offset U</strong> and <strong>Offset V</strong> to place the texture. Planar and box projections can overlap.</p>
+<p>On a tube, <strong>Outline UVs → Match Layout</strong> uses the main layout. <strong>Along Outline · Length</strong> follows the distance along the border. <strong>Along Outline · Stretch</strong> fits each border into the 0–1 range.</p>
+<h3 id="triplanar-image-materials">Triplanar image materials<a class="headerlink" href="#triplanar-image-materials" title="Permanent link">&para;</a></h3>
+<p>In <strong>Materials &amp; UVs</strong>, choose an image under <strong>Image for New Material</strong> and click <strong>Create Triplanar Material</strong>. Leave the image empty to try a preview grid. The material blends projections from three axes without changing the UV map.</p>
+<p>Use <strong>Assigned Triplanar</strong> to change the image, seam blend, repeat, rotation or offset. Edits affect every object using that material. For export to an application that needs UV textures, bake the result to a UV map first.</p>
+<h3 id="finishing-or-removing-runic">Finishing or removing RUNIC<a class="headerlink" href="#finishing-or-removing-runic" title="Permanent link">&para;</a></h3>
+<ol>
+<li>In Object Mode, select the inscription and enable <strong>Viewport</strong>. Resolve any missing surface target first.</li>
+<li>Choose <strong>Finish → Create Mesh Copy</strong>. The copy uses the current frame at <strong>Final</strong> detail. Other modifiers use their viewport settings.</li>
+<li>Leave <strong>Hide Editable Source</strong> enabled to hide the original in this view layer and in renders. If the option is unavailable, both objects stay visible. Confirm with <strong>Create Mesh Copy</strong>, then check the materials and UV layers.</li>
+<li>To edit the inscription again, select the copy and click <strong>Return to Source</strong>. The copy stays in the scene. Make another copy after editing if you need an updated mesh.</li>
+</ol>
+<p><a href="../../assets/images/runic/sword-finish.png"><img alt="Finished sword inscription with its face count, assigned material, UVMap and Return to Source button" class="docs-shot" height="815" loading="lazy" src="../../assets/images/runic/sword-finish.png" width="1344" /></a></p>
+<p>To remove the procedural setup, open the down-arrow menu beside <strong>Render</strong> and choose <strong>Remove RUNIC from Object</strong>. Make a mesh copy first if you want to keep the generated geometry.</p>
+<h2 id="preview-quality-and-animation">Preview quality and animation<a class="headerlink" href="#preview-quality-and-animation" title="Permanent link">&para;</a></h2>
+<h3 id="draft-and-final">Draft and Final<a class="headerlink" href="#draft-and-final" title="Permanent link">&para;</a></h3>
+<p>In <strong>Inscription</strong>, choose <strong>Draft</strong> to skip wear and reduce wrap, bevel and outline detail while you work. Switch to <strong>Final</strong> to judge surface contact and fine detail. This setting affects all viewport modes, including Rendered. Actual renders and <strong>Create Mesh Copy</strong> use full RUNIC detail.</p>
+<p><strong>Viewport</strong> and <strong>Render</strong> independently switch the RUNIC modifier on or off for each output. Keep <strong>Viewport</strong> enabled for placement checks. Do not keyframe <strong>Draft</strong>. A keyframe or driver on this setting prevents mesh creation.</p>
+<h3 id="animation">Animation<a class="headerlink" href="#animation" title="Permanent link">&para;</a></h3>
+<p>Choose the font, lettering and style before animating. Right-click an animatable value and choose <strong>Insert Keyframe</strong>. You can animate placement, size, depth, wear and UV transforms.</p>
+<p>For example, enable <strong>Placement → Taper</strong> on an open path. Keyframe <strong>End Size ×</strong> at 1 on frame 1 and at 0.55 on frame 30. Check the fit at both frames. If <strong>Rune Size</strong> is animated or driven, edit its animation instead of using <strong>Fit Text</strong>.</p>
+<p>If an older project shows <strong>Convert RUNIC Animation</strong>, review the warning. <strong>Convert Safe Channels</strong> works on a local copy of the action. Existing destination keys and custom drivers take priority. Check conflicts in the Graph Editor.</p>
+<h2 id="personal-libraries">Personal libraries<a class="headerlink" href="#personal-libraries" title="Permanent link">&para;</a></h2>
+<p>Open <strong>My Runes</strong> beside <strong>Browse Fonts</strong> or in the creation panel. Turn off <strong>Weathered Runes</strong> before importing a font or changing its keyboard mapping.</p>
+<p>An import applies to the active inscription. To add a library without changing an inscription, make an ordinary object active first. <strong>Blender's Undo does not reverse changes saved to My Runes.</strong></p>
+<h3 id="importing-a-font">Importing a font<a class="headerlink" href="#importing-a-font" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Choose <strong>My Runes → Import Font File</strong> and select an OTF or TTF file.</li>
+<li>Review the characters. <strong>Keep</strong> and <strong>Ignore</strong> control which symbols appear in the picker and in Random mode. They do not remove characters from the font file.</li>
+<li>Choose <strong>Text + Symbols</strong> for keyboard input or <strong>Symbols Only</strong> for a library of marks. Enter a name and click <strong>Add to My Runes</strong>.</li>
+<li>Select the font under <strong>Browse Fonts → My Runes</strong>.</li>
+</ol>
+<p>Before choosing <strong>Replace Existing</strong>, check the affected inscriptions. They can be in more than one scene.</p>
+<h3 id="importing-hand-drawn-symbols">Importing hand-drawn symbols<a class="headerlink" href="#importing-hand-drawn-symbols" title="Permanent link">&para;</a></h3>
+<p>Choose <strong>My Runes → Import Drawings</strong> and select a PNG, JPEG or TIFF image. RUNIC converts the artwork to monochrome shapes.</p>
+<table>
+<thead>
+<tr>
+<th>Layout</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Single</strong></td>
+<td>One symbol, including any separate strokes or dots.</td>
+</tr>
+<tr>
+<td><strong>Auto Separate</strong></td>
+<td>Individual marks on a page. Increase <strong>Join Nearby</strong> to combine related strokes or lower it to separate neighbours.</td>
+</tr>
+<tr>
+<td><strong>Even Grid</strong></td>
+<td>Regular rows and columns. Match <strong>Rows</strong> and <strong>Columns</strong> to the sheet. Reduce <strong>Cell Padding</strong> if strokes are cut off.</td>
+</tr>
+</tbody>
+</table>
+<p>For example, a six-by-six grid gives 36 symbols. The five dots in the first cell below belong to one rune. <strong>Even Grid</strong> keeps them together.</p>
+<p><a href="../../assets/images/runic/drawings-grid.png"><img alt="Even Grid detects 36 symbols and compares two traces of a five-dot rune" class="docs-shot docs-shot--compact" height="999" loading="lazy" src="../../assets/images/runic/drawings-grid.png" width="775" /></a></p>
+<ol>
+<li>Under <strong>Clean the Drawings</strong>, adjust <strong>Ink Detection</strong>. Use <strong>Invert Light and Dark</strong> for pale artwork on a dark page, <strong>Remove Specks</strong> for stray dots and <strong>Close Gaps</strong> for small breaks.</li>
+<li>In <strong>Advanced</strong>, raise <strong>Trace Detail</strong> to follow the drawing more closely. For noisy edges, try <strong>Image Preparation → Filtered</strong> and <strong>Trace Smoothing</strong> at 0.35.</li>
+<li>Enable <strong>Compare Outlines</strong> and choose a <strong>Preview Rune</strong>. Check thin strokes, small holes and any marks flagged for review.</li>
+<li>Review <strong>Keep</strong> and <strong>Ignore</strong> on every page. Enter a name and click <strong>Create Rune Library</strong>. Split large sheets if RUNIC detects more than 256 marks.</li>
+</ol>
+<h3 id="assigning-keyboard-keys-to-drawings">Assigning keyboard keys to drawings<a class="headerlink" href="#assigning-keyboard-keys-to-drawings" title="Permanent link">&para;</a></h3>
+<p>RUNIC assigns keys in import order: <strong>a–z</strong>, then <strong>A–Z</strong>, then <strong>0–9</strong>. Any remaining glyphs are available in <strong>Symbols</strong>.</p>
+<ol>
+<li>Select an inscription using the hand-drawn font. Turn off <strong>Weathered Runes</strong> on inscriptions using that font. Choose <strong>My Runes → Edit Keyboard Mapping</strong>.</li>
+<li>Enter a unique, case-sensitive character beside each mark. Leave a key blank to keep a mark in the symbol picker only. <strong>Quick Assign</strong> replaces assignments on all pages and clears entries beyond the preset.</li>
+<li>Review the lettering preview and click <strong>Save Updated OTF</strong> to save the new library revision.</li>
+</ol>
+<p><a href="../../assets/images/runic/keyboard-map.png"><img alt="Edit Keyboard Mapping with one case-sensitive key per drawing and a page selector" class="docs-shot docs-shot--compact" height="999" loading="lazy" src="../../assets/images/runic/keyboard-map.png" width="775" /></a></p>
+<p>Changing a key can change existing <strong>Text</strong>. <strong>Symbols</strong> keeps the chosen glyphs. Clearing all assignments converts typed lettering on loaded objects using the font to <strong>Symbols</strong>.</p>
+<h3 id="renaming-exporting-and-refreshing-personal-fonts">Renaming, exporting, and refreshing personal fonts<a class="headerlink" href="#renaming-exporting-and-refreshing-personal-fonts" title="Permanent link">&para;</a></h3>
+<p>Select an inscription using the font, then open <strong>My Runes</strong>.</p>
+<ul>
+<li><strong>Rename Font</strong> changes the library name and current filename.</li>
+<li><strong>Export Current Font</strong> saves a separate copy for other applications. Install that copy and reopen the application after changing a mapping.</li>
+<li><strong>Refresh Glyph Previews</strong> rebuilds missing previews. To change the traced shapes themselves, import the drawing again.</li>
+<li><strong>Revert Library Revision</strong> restores the previous revision when available. Review the affected inscriptions before confirming.</li>
+</ul>
+<h3 id="saved-project-fonts">Saved project fonts<a class="headerlink" href="#saved-project-fonts" title="Permanent link">&para;</a></h3>
+<p>If <strong>Verify Project Font</strong> appears, compare the project's font with <strong>My Runes</strong>. When the library is missing or different, <strong>Saved with Project</strong> keeps the packed font and existing lettering. You can still adjust placement and appearance.</p>
+<table>
+<thead>
+<tr>
+<th>To change the lettering</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keep the original symbols</td>
+<td>Restore the matching library and choose <strong>Relink</strong>.</td>
+</tr>
+<tr>
+<td>Use a different revision of the same library</td>
+<td>Choose <strong>Use Library Revision</strong>. Compare <strong>Current</strong> and <strong>Proposed</strong> before accepting. This changes the inscription, not the library on disk.</td>
+</tr>
+<tr>
+<td>Replace an unavailable font</td>
+<td>Choose <strong>Browse Fonts</strong>, select another font and check the resulting lettering.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="troubleshooting-and-support">Troubleshooting and support<a class="headerlink" href="#troubleshooting-and-support" title="Permanent link">&para;</a></h2>
+<p>See the <a href="../faq/">RUNIC FAQ</a> for help with missing symbols, surface fitting, geometry, personal libraries and recovering a hidden inscription.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; BLUE NILE 3D
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.indexes", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
