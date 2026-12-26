@@ -1,8 +1,6 @@
 # Magic Eye Maker
 
-Magic Eye Maker creates autostereograms—single patterned images containing a hidden three-dimensional form—from Blender scene depth.
-
-The active camera and scene geometry define the hidden form. Choose a procedural pattern or use your own images for the visible surface, then generate a still image or animation sequence.
+Magic Eye Maker creates autostereograms: repeating patterns that reveal a hidden 3D shape when viewed a certain way. Use a Blender camera view or a grayscale depth image for the shape, then adjust the pattern in the 3D Viewport. Save a still, a set of variations or a numbered image sequence.
 
 ## Documentation
 
@@ -12,7 +10,7 @@ The active camera and scene geometry define the hidden form. Choose a procedural
 
     ---
 
-    Installation, depth setup, pattern sources, image layers, animation, output, and advanced controls.
+    Depth setup, live preview, patterns, saved looks, printing, animation and export.
 
     [Read the User Guide](user-guide.md)
 
@@ -20,7 +18,7 @@ The active camera and scene geometry define the hidden form. Choose a procedural
 
     ---
 
-    Help with depth ranges, viewing, pattern distortion, image layers, animation loops, and output files.
+    Help with viewing, depth, missing images, blocked exports and interrupted sequences.
 
     [Read the FAQ](faq.md)
 
@@ -28,11 +26,16 @@ The active camera and scene geometry define the hidden form. Choose a procedural
 
 ## Quick start
 
-1. Install the Magic Eye Maker ZIP through **Edit → Preferences → Get Extensions → Install from Disk**.
-2. Open a scene with an active camera and visible geometry.
-3. Set the resolution in Blender's **Output Properties**.
-4. Open **3D Viewport → Sidebar → Magic Eye** and choose an **Output Folder**.
-5. Open **Depth Map / Viewport**, click **Fit Mist Range**, and begin with **Mist Falloff: Linear** and **Depth Gamma: 1**.
-6. Click **Preview** to quickly render pattern and depth preview images, then click **Generate** to create the final stereogram.
+1. [Install Magic Eye Maker](user-guide.md#installation). In the 3D Viewport, press `N` and open the **Magic Eye** tab.
+2. Frame a subject with the active camera. In **Hidden Image**, choose **Scene** and click **Auto Fit**.
+3. In **Export**, set the image size and choose an output folder.
+4. Click **Preview Stereogram**. Use **Depth** to check the hidden shape and **Stereogram** to judge the finished effect.
+5. Choose **Animation → Current Frame**, then click **Export**. Use **Open Last Folder** to find the saved image.
 
-See the [User Guide](user-guide.md) for the complete controls.
+### Try the Orbit example
+
+The pattern below hides a ringed planet. Open it at full size and look through the image as if you were focusing behind the screen. Let the two guide dots overlap in the middle, then look for the shape in the pattern.
+
+[![Blue and cream Orbit stereogram with two guide dots above the pattern](../assets/images/magic-eye-maker/orbit-stereogram.png){ .docs-shot loading=lazy width=1024 height=576 }](../assets/images/magic-eye-maker/orbit-stereogram.png)
+
+[Reveal the hidden shape](../assets/images/magic-eye-maker/orbit-reveal.png) or [make this example without a camera](user-guide.md#try-orbit-without-a-camera).

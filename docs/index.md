@@ -31,7 +31,7 @@ Official installation instructions, user guides, feature references, FAQs, and t
 
     ---
 
-    Creates autostereograms with hidden three-dimensional forms from Blender scene depth.
+    Creates autostereograms from Blender scene depth or a grayscale depth image.
 
     [Open Magic Eye Maker documentation](magic-eye-maker/index.md)
 
